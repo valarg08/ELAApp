@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="A trapezoid with bases 6 and 12 and a midsegment of 9 halfway down. The midsegment is half the sum of the bases, the area is half the height times the sum of the bases, and a regular polygon has area half the apothem times the perimeter.">
+<title>A trapezoid with bases 6 and 12 and a midsegment of 9 halfway down. The midsegment is half the sum of the bases, the area is half the height times the sum of the bases, and a regular polygon has area half the apothem times the perimeter.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.wa{fill:#0d9488;fill-opacity:.3;stroke:none}
+.wo{fill:#ea580c;fill-opacity:.3;stroke:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">Trapezoids and areas</text><path d="M70 190 L250 190 L220 70 L100 70 Z" class="ln"/><line x1="85" y1="130" x2="235" y2="130" class="dsh"/><text x="150" y="62" class="s">6</text><text x="150" y="212" class="s">12</text><text x="158" y="124" class="o">9</text><text x="330" y="62" class="a">Midsegment = (b₁ + b₂) ÷ 2</text><text x="330" y="92">It sits halfway up and is parallel</text><text x="330" y="124" class="b">Area = ½ × h × (b₁ + b₂)</text><text x="330" y="156" class="b">Triangle: ½ × base × height</text><text x="330" y="188" class="o">Regular polygon: ½ × apothem × perimeter</text><text x="330" y="222" class="s">Isosceles trapezoid: opposite angles add to 180°</text>
+</svg>

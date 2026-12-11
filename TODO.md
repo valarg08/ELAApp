@@ -25,6 +25,7 @@ Last updated: 2026-11-03 (PSAT Equations with Fractions study guide).
 - [x] Equations with Fractions study guide (`/psat/fraction-equations`): seven chapters from the GoTutor Math video, middle-school and PSAT problem sets; a teacher should check the B.E.S.T. codes (psat-design.md)
 - [x] Exponent Rules study guide (`/psat/exponent-rules`): nine rule chapters from the GoTutor Math video, 50 problems each from easy to hard, and a 50-problem final test that mixes every rule (psat-design.md)
 - [x] Parallel Lines and Angles study guide (`/psat/parallel-lines`): ten chapters from The Organic Chemistry Tutor video, 50 problems each from easy to hard, and a 50-problem final test that mixes them (psat-design.md)
+- [x] Geometry EOC study guide (`/psat/geometry-eoc`): fifteen chapters from two Mr. Sedano's Class released-test videos (questions 1–30), 50 original problems each from easy to hard, and a 50-problem final test that mixes them (psat-design.md)
 
 ## 1. Story Writing content (SL8–SL12): next up
 

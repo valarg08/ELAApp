@@ -11,6 +11,8 @@ export type Topic = {
   title: string;
   /** Where the topic starts in the video (m:ss). Left out when the video has no chapter times. */
   start?: string;
+  /** A different video than the guide's main one (a guide made from a series of videos). */
+  url?: string;
   /** Our own topic, not in the video: no "Watch the video" link. */
   own?: boolean;
   intro: string;
@@ -27,6 +29,8 @@ export type Guide = {
   /** The diagrams' folder in public/guides. */
   folder: string;
   video: { url: string; label: string };
+  /** Further videos of the same series, listed with the source. */
+  moreVideos?: { url: string; label: string }[];
   topics: Topic[];
   /** Topic id → its diagram (our own drawing) and description. */
   figures: Record<string, { file: string; alt: string }>;
@@ -91,7 +95,9 @@ function TopicBody({ guide, t }: { guide: Guide; t: Topic }) {
       {!t.own && (
         <p className="text-sm">
           <a
-            href={t.start ? `${guide.video.url}&t=${m * 60 + s}s` : guide.video.url}
+            href={
+              t.start ? `${t.url ?? guide.video.url}&t=${m * 60 + s}s` : (t.url ?? guide.video.url)
+            }
             className="text-brand underline"
             target="_blank"
             rel="noreferrer"
@@ -297,6 +303,15 @@ export function StudyGuide({ guide }: { guide: Guide }) {
           {guide.video.label}
           <span className="sr-only"> (opens in a new tab)</span>
         </a>
+        {guide.moreVideos?.map((v) => (
+          <span key={v.url}>
+            {' and '}
+            <a href={v.url} className="underline" target="_blank" rel="noreferrer">
+              {v.label}
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          </span>
+        ))}
         . The notes and questions here are our own.
       </p>
     </div>

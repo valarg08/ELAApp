@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="A cone with radius 3, height 4 and slant height 5. Its surface area is pi r squared plus pi r l, which is 24 pi. Slicing a solid gives circles, rectangles, triangles or trapezoids depending on the direction of the cut.">
+<title>A cone with radius 3, height 4 and slant height 5. Its surface area is pi r squared plus pi r l, which is 24 pi. Slicing a solid gives circles, rectangles, triangles or trapezoids depending on the direction of the cut.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.wa{fill:#0d9488;fill-opacity:.3;stroke:none}
+.wo{fill:#ea580c;fill-opacity:.3;stroke:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">Surface area and cross-sections</text><path d="M170 40 L100 190 L240 190 Z" class="ln"/><ellipse cx="170" cy="190" rx="70" ry="14" class="ln"/><line x1="170" y1="40" x2="170" y2="190" class="dsh"/><line x1="170" y1="190" x2="240" y2="190" class="dsh"/><text x="176" y="120" class="s">h = 4</text><text x="196" y="184" class="s">r = 3</text><text x="222" y="110" class="s">l = 5</text><text x="330" y="62" class="a">Cone: SA = πr² + πrl</text><text x="330" y="88">= 9π + 15π = 24π</text><text x="330" y="120" class="b">Cut parallel to the base: circle</text><text x="330" y="146" class="b">Cut through the apex: triangle</text><text x="330" y="172" class="o">Prism or cylinder, straight cut: rectangle</text><text x="330" y="198" class="o">Pyramid, off-centre cut: trapezoid</text>
+</svg>

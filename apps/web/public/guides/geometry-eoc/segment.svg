@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="Segment MN with point P between them so that MP to PN is 2 to 1. The segment is three equal steps and P is two steps from M, so P is two thirds of the way from M to N.">
+<title>Segment MN with point P between them so that MP to PN is 2 to 1. The segment is three equal steps and P is two steps from M, so P is two thirds of the way from M to N.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.wa{fill:#0d9488;fill-opacity:.3;stroke:none}
+.wo{fill:#ea580c;fill-opacity:.3;stroke:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">A point P with MP : PN = 2 : 1</text><line x1="60" y1="110" x2="580" y2="110" class="ln"/><circle cx="60" cy="110" r="4.5" class="dot"/><circle cx="407" cy="110" r="4.5" class="dot"/><circle cx="580" cy="110" r="4.5" class="dot"/><text x="52" y="140" class="n">M</text><text x="400" y="140" class="n">P</text><text x="572" y="140" class="n">N</text><line x1="60" y1="84" x2="407" y2="84" class="th"/><line x1="407" y1="84" x2="580" y2="84" class="dsh"/><text x="200" y="74" class="b">2 steps</text><text x="470" y="74" class="o">1 step</text><text x="20" y="184" class="a">P = M + 2/3 × (N − M)</text><text x="20" y="212" class="s">Add the parts (2 + 1 = 3). P is 2 of the 3 steps from M.</text><text x="20" y="234" class="s">Do the x-coordinate and the y-coordinate separately.</text>
+</svg>

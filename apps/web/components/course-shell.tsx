@@ -22,6 +22,7 @@ import { QUADRATICS } from '@/features/math/psat-quadratics-guide';
 import { RADICALS } from '@/features/math/psat-radicals-guide';
 import { EXPONENT_RULES } from '@/features/math/psat-exponent-rules-guide';
 import { PARALLEL_LINES } from '@/features/math/psat-parallel-lines-guide';
+import { GEOMETRY_EOC } from '@/features/math/psat-geometry-eoc-guide';
 import { FUNCTIONS } from '@/features/math/psat-functions-guide';
 import { POWERS } from '@/features/math/psat-powers-guide';
 import { FRACTION_EQUATIONS } from '@/features/math/psat-fraction-equations-guide';
@@ -44,6 +45,7 @@ const PSAT_GUIDES = [
   { guide: EXPONENT_RULES, icon: 'xⁿ' },
   { guide: PARALLEL_LINES, icon: '∥' },
   { guide: FRACTION_EQUATIONS, icon: '½' },
+  { guide: GEOMETRY_EOC, icon: '△' },
 ].map(({ guide, icon }) => ({
   href: guide.href,
   title: guide.title,

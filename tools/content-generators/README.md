@@ -149,6 +149,20 @@ node tools/content-generators/parallel-lines/figs.cjs    # writes public/guides/
 - `build.cjs` runs every problem's own check (an independent angle measure, or the solution substituted back) and math-check, and enforces 50 per chapter and no repeated question across the guide.
 - Transversal problems use the `transversal` figure with the angles numbered 1–8, leaning like ∠2.
 
+## PSAT Geometry EOC guide (`geometry-eoc/`)
+
+Generates the problem file and diagrams of `/psat/geometry-eoc` (fifteen chapters and a final test, 50 problems each):
+
+```bash
+node tools/content-generators/geometry-eoc/build.cjs   # writes psat-geometry-eoc-problems.ts (--list prints every question and answer)
+pnpm exec prettier --write apps/web/features/math/psat-geometry-eoc-problems.ts
+node tools/content-generators/geometry-eoc/figs.cjs    # writes public/guides/geometry-eoc/*.svg
+```
+
+- `lib.cjs`: the problem builders, the chapter filler (no repeated question across the guide), Pythagorean triples and the figure builders (it reuses the transversal helpers of `parallel-lines/lib.cjs`). `chapters1.cjs`: trig, segment ratios, dilations, transversals, parallelograms. `chapters2.cjs`: logic, congruence, circles, coordinates, solids. `chapters3.cjs` (second video): trapezoids, similar figures, circle equations, chords, rotations. Each chapter is three tiers, 1–16 warm-up, 17–34 core, 35–50 challenge.
+- `build.cjs` runs each problem's own `_check` (an independent recomputation) and math-check, and enforces 50 per chapter. The final test takes 15 warm-up, 15 core and 20 challenge problems drawn round the chapters.
+- Needs `packages/math-check/dist` (run `pnpm build` once).
+
 ## Guide diagrams (`guide-diagrams/`)
 
 `alg-svg.mjs`, `geo-svg.mjs`, `ns-svg.mjs` (with `svg-kit.mjs`) drew the diagrams of the PSAT Algebra, Geometry

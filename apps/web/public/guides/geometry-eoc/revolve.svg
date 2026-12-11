@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="A rectangle touching a vertical line makes a cylinder when rotated, and a right triangle with a leg on the line makes a cone. A semicircle makes a sphere. A perpendicular bisector is built with arcs from both endpoints, opened wider than half the segment.">
+<title>A rectangle touching a vertical line makes a cylinder when rotated, and a right triangle with a leg on the line makes a cone. A semicircle makes a sphere. A perpendicular bisector is built with arcs from both endpoints, opened wider than half the segment.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.wa{fill:#0d9488;fill-opacity:.3;stroke:none}
+.wo{fill:#ea580c;fill-opacity:.3;stroke:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">Rotating a flat shape</text><line x1="70" y1="50" x2="70" y2="210" class="dsh"/><path d="M70 90 L130 90 L130 170 L70 170 Z" class="th"/><text x="150" y="136" class="a">→ cylinder</text><path d="M260 90 L320 170 L260 170 Z" class="th"/><line x1="260" y1="50" x2="260" y2="210" class="dsh"/><text x="330" y="136" class="a">→ cone</text><text x="20" y="232" class="s">Away from the line: a hollow tube. Semicircle: a sphere.</text><text x="400" y="70" class="b">Construction: perpendicular bisector</text><text x="400" y="98">open the compass past half the segment</text><text x="400" y="124">arc from each end; the arcs cross twice</text><text x="400" y="150">the line through both crossings is it</text><text x="400" y="188" class="o">Counterexample: one case that breaks a claim.</text>
+</svg>

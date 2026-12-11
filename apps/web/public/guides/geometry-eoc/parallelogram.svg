@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="A parallelogram with its diagonals. Opposite sides and angles are equal, consecutive angles add to 180 degrees and the diagonals bisect each other. Rectangles have equal diagonals; rhombuses have perpendicular diagonals.">
+<title>A parallelogram with its diagonals. Opposite sides and angles are equal, consecutive angles add to 180 degrees and the diagonals bisect each other. Rectangles have equal diagonals; rhombuses have perpendicular diagonals.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.wa{fill:#0d9488;fill-opacity:.3;stroke:none}
+.wo{fill:#ea580c;fill-opacity:.3;stroke:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">Parallelogram ABCD</text><path d="M70 190 L250 190 L310 70 L130 70 Z" class="ln"/><line x1="70" y1="190" x2="310" y2="70" class="dsh"/><line x1="250" y1="190" x2="130" y2="70" class="dsh"/><circle cx="190" cy="130" r="4.5" class="dot"/><text x="52" y="206" class="n">A</text><text x="252" y="208" class="n">B</text><text x="314" y="64" class="n">C</text><text x="112" y="62" class="n">D</text><text x="198" y="124" class="n">E</text><text x="350" y="62" class="a">Opposite sides: equal</text><text x="350" y="88" class="a">Opposite angles: equal</text><text x="350" y="114" class="o">Consecutive angles: 180°</text><text x="350" y="140" class="b">Diagonals bisect each other</text><text x="350" y="176">Rectangle: diagonals equal</text><text x="350" y="200">Rhombus: diagonals perpendicular</text><text x="350" y="224" class="s">Square: both</text>
+</svg>
