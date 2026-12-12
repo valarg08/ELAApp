@@ -57,6 +57,12 @@ export default async function PsatHome() {
             <p className="text-lg font-bold">PSAT review</p>
             <p className="text-muted">The PSAT math facts on one printable sheet</p>
           </Link>
+          <Link href="/psat/geometry-eoc" className={tile}>
+            <p className="text-lg font-bold">Geometry EOC</p>
+            <p className="text-muted">
+              Fifteen chapters of Geometry EOC topics, 50 problems each, and a final test
+            </p>
+          </Link>
           <section
             aria-labelledby="about-psat"
             className="rounded-2xl border border-border bg-card p-5 shadow-sm"
