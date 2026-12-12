@@ -13,40 +13,14 @@ import type { ReactNode } from 'react';
 import { serverApi } from '@/lib/server-api';
 import { SidePanel } from './course-frame';
 import { navFocus } from './course-styles';
-import { ALGEBRA } from '@/features/math/psat-algebra-guide';
-import { GEOMETRY } from '@/features/math/psat-geometry-guide';
-import { NUMBER_SENSE } from '@/features/math/psat-number-sense-guide';
-import { FACTORING } from '@/features/math/psat-factoring-guide';
-import { INEQUALITIES } from '@/features/math/psat-inequalities-guide';
-import { QUADRATICS } from '@/features/math/psat-quadratics-guide';
-import { RADICALS } from '@/features/math/psat-radicals-guide';
-import { EXPONENT_RULES } from '@/features/math/psat-exponent-rules-guide';
-import { PARALLEL_LINES } from '@/features/math/psat-parallel-lines-guide';
-import { GEOMETRY_EOC } from '@/features/math/psat-geometry-eoc-guide';
-import { FUNCTIONS } from '@/features/math/psat-functions-guide';
-import { POWERS } from '@/features/math/psat-powers-guide';
-import { FRACTION_EQUATIONS } from '@/features/math/psat-fraction-equations-guide';
+import { PSAT_GUIDES } from '@/features/math/psat-guides';
 import { MathFactSheets, PsatReviewLink } from './math-fact-sheets';
 import { MentalCheatSheets } from './mental-cheat-sheets';
 import { ProgressBar } from './progress-bar';
 import { SatChapterNav, SatProgress } from './sat-side';
 
-/** PSAT Math study guides, below the units in the Chapters menu; a guide's sub-modules unfold on its pages. */
-const PSAT_GUIDES = [
-  { guide: GEOMETRY, icon: '📐' },
-  { guide: ALGEBRA, icon: '🧮' },
-  { guide: NUMBER_SENSE, icon: '🔢' },
-  { guide: QUADRATICS, icon: '📈' },
-  { guide: FACTORING, icon: '✂️' },
-  { guide: INEQUALITIES, icon: '≷' },
-  { guide: RADICALS, icon: '√' },
-  { guide: FUNCTIONS, icon: 'ƒ' },
-  { guide: POWERS, icon: '10ⁿ' },
-  { guide: EXPONENT_RULES, icon: 'xⁿ' },
-  { guide: PARALLEL_LINES, icon: '∥' },
-  { guide: FRACTION_EQUATIONS, icon: '½' },
-  { guide: GEOMETRY_EOC, icon: '△' },
-].map(({ guide, icon }) => ({
+/** The study guides in the Chapters menu, below the units; a guide's sub-modules unfold on its pages. */
+const GUIDE_NAV = PSAT_GUIDES.map(({ guide, icon }) => ({
   href: guide.href,
   title: guide.title,
   icon,
@@ -194,7 +168,7 @@ export async function CourseShell({
             Study guides
           </h3>
           <ul aria-labelledby="psat-guides" className="mt-1 flex flex-col gap-1">
-            {PSAT_GUIDES.map((g) => (
+            {GUIDE_NAV.map((g) => (
               <li key={g.href}>
                 <Link
                   href={g.href}
