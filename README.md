@@ -18,22 +18,23 @@ pnpm install
 cp .env.example .env        # then fill in DATABASE_URL, DATABASE_TEST_URL and JWT_ACCESS_SECRET
 pnpm db:migrate             # create the tables in the development database
 pnpm content:sync           # load the lessons from /content into the database
-pnpm db:seed                # create the default teacher and admin logins (below)
+pnpm db:seed                # create the default teacher, admin, class and student logins (below)
 pnpm dev
 ```
 
-- Web app: http://localhost:3000 (log in as the default teacher, add a class and students, then try "I'm a student")
+- Web app: http://localhost:3000 (log in as the default teacher, or choose "I'm a student" and join the demo class with the code below)
 - API health: http://localhost:4000/api/v1/health
 - System status page: http://localhost:3000/status
 
 ### Default logins (development only)
 
-`pnpm db:seed` creates these accounts in the development database. Running it again resets the passwords and unlocks the accounts.
+`pnpm db:seed` creates these accounts in the development database. Running it again resets the passwords and the student's word code, and unlocks the accounts.
 
-| Role | Email | Password |
+| Role | Sign in with | Password or code |
 |---|---|---|
 | Teacher | `teacher@storyforge.test` | `storyforge-teacher` |
 | Admin | `admin@storyforge.test` | `storyforge-admin` |
+| Student | class code `CLASS2`, then “Demo Student” | word code `panda7` |
 
 The seed refuses to run when `NODE_ENV=production`. Never create these accounts on a real server.
 
@@ -46,7 +47,7 @@ The seed refuses to run when `NODE_ENV=production`. Never create these accounts 
 | `pnpm test` | Unit and API tests (Vitest). API tests use the test database from `DATABASE_TEST_URL` |
 | `pnpm test:e2e` | Browser tests (Playwright). Starts its own API and web app on ports 4100/3100 against the test database |
 | `pnpm db:migrate` | Create and apply a migration after changing `packages/db/prisma/schema.prisma` |
-| `pnpm db:seed` | Create or reset the default teacher and admin logins in the development database |
+| `pnpm db:seed` | Create or reset the default teacher, admin, class and student logins in the development database |
 | `pnpm content:check` / `pnpm content:sync` | Validate the lesson files in `/content` / load them into the database |
 | `pnpm ai:eval` | Run the AI golden set against the real Claude API (needs `ANTHROPIC_API_KEY`; costs money) |
 | `pnpm db:validate` | Validate the Prisma schema |
