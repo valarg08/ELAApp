@@ -63,6 +63,13 @@ export default async function PsatHome() {
               Fifteen chapters of Geometry EOC topics, 50 problems each, and a final test
             </p>
           </Link>
+          <Link href="/psat/parallel-lines" className={tile}>
+            <p className="text-lg font-bold">Parallel Lines and Angles</p>
+            <p className="text-muted">
+              Ten chapters on transversals, angle pairs and polygon angles, 50 problems each, and a
+              final test
+            </p>
+          </Link>
           <section
             aria-labelledby="about-psat"
             className="rounded-2xl border border-border bg-card p-5 shadow-sm"
