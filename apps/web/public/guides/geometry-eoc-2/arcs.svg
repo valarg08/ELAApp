@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="A circle with a central angle and an inscribed angle that intercept the same arc. The central angle equals the arc and the inscribed angle is half of it.">
+<title>A circle with a central angle and an inscribed angle that intercept the same arc. The central angle equals the arc and the inscribed angle is half of it.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">Central and inscribed angles</text><circle cx="170" cy="145" r="80" class="ln"/><line x1="170" y1="145" x2="101" y2="185" class="ln"/><line x1="170" y1="145" x2="239" y2="185" class="ln"/><line x1="170" y1="65" x2="101" y2="185" class="th"/><line x1="170" y1="65" x2="239" y2="185" class="th"/><circle cx="170" cy="145" r="4.5" class="dot"/><text x="83" y="203" class="n">A</text><text x="245" y="203" class="n">B</text><text x="166" y="55" class="n">C</text><text x="156" y="171" class="o">2x</text><text x="164" y="103" class="b">x</text><text x="320" y="62" class="a">Central angle = its arc</text><text x="320" y="94" class="b">Inscribed angle = half its arc</text><text x="320" y="126">Same arc ⇒ equal inscribed angles</text><text x="320" y="158">An angle on a diameter is 90°</text><text x="320" y="190">Opposite angles of a cyclic</text><text x="320" y="222" class="s">quadrilateral add to 180°</text>
+</svg>

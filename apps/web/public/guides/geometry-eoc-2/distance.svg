@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="Two points on a grid joined by a segment, with the horizontal and vertical steps drawn as the legs of a right triangle. The distance is the square root of the sum of the squares of the steps.">
+<title>Two points on a grid joined by a segment, with the horizontal and vertical steps drawn as the legs of a right triangle. The distance is the square root of the sum of the squares of the steps.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">Distance and midpoint</text><line x1="40" y1="200" x2="280" y2="200" class="ar"/><line x1="70" y1="60" x2="70" y2="230" class="ar"/><path d="M100 180 L240 180 L240 90" class="dsh"/><line x1="100" y1="180" x2="240" y2="90" class="th"/><circle cx="100" cy="180" r="4.5" class="dot"/><circle cx="240" cy="90" r="4.5" class="dot"/><text x="168" y="200" class="o">Δx</text><text x="248" y="140" class="o">Δy</text><text x="140" y="122" class="b">d</text><text x="330" y="70" class="a">d = √(Δx² + Δy²)</text><text x="330" y="104" class="b">Midpoint: average the coordinates</text><text x="330" y="138">Other endpoint: take the same step again</text><text x="330" y="172">Compare d² with r² to place a point</text><text x="330" y="206" class="s">Perpendicular slopes multiply to −1</text>
+</svg>

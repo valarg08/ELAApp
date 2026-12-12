@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="A circle with a chord AB and a diameter through the centre perpendicular to it. The diameter bisects the chord and its arc, and half the chord, the distance to the centre and the radius make a right triangle.">
+<title>A circle with a chord AB and a diameter through the centre perpendicular to it. The diameter bisects the chord and its arc, and half the chord, the distance to the centre and the radius make a right triangle.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">Chords and arcs</text><circle cx="160" cy="140" r="80" class="ln"/><line x1="96" y1="188" x2="224" y2="188" class="th"/><line x1="160" y1="60" x2="160" y2="220" class="dsh"/><circle cx="160" cy="140" r="4.5" class="dot"/><circle cx="160" cy="188" r="4.5" class="dot"/><text x="86" y="206" class="n">A</text><text x="228" y="206" class="n">B</text><text x="166" y="136" class="n">O</text><text x="120" y="170" class="s">half</text><text x="166" y="168" class="o">d</text><line x1="160" y1="140" x2="96" y2="188" class="ar"/><text x="100" y="140" class="b">r</text><text x="330" y="70" class="a">A diameter ⊥ a chord bisects it</text><text x="330" y="104">and bisects its arc as well</text><text x="330" y="138" class="b">half² + d² = r²</text><text x="330" y="172">Congruent chords cut congruent arcs</text><text x="330" y="206" class="s">The arcs of a circle add to 360°</text>
+</svg>

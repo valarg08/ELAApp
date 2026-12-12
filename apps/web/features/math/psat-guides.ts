@@ -5,6 +5,7 @@ import { FRACTION_EQUATIONS } from './psat-fraction-equations-guide';
 import { FUNCTIONS } from './psat-functions-guide';
 import { GEOMETRY } from './psat-geometry-guide';
 import { GEOMETRY_EOC } from './psat-geometry-eoc-guide';
+import { GEOMETRY_EOC_2 } from './psat-geometry-eoc-2-guide';
 import { INEQUALITIES } from './psat-inequalities-guide';
 import { NUMBER_SENSE } from './psat-number-sense-guide';
 import { PARALLEL_LINES } from './psat-parallel-lines-guide';
@@ -32,4 +33,5 @@ export const PSAT_GUIDES: { guide: Guide; icon: string }[] = [
   { guide: PARALLEL_LINES, icon: '∥' },
   { guide: FRACTION_EQUATIONS, icon: '½' },
   { guide: GEOMETRY_EOC, icon: '△' },
+  { guide: GEOMETRY_EOC_2, icon: '◎' },
 ];

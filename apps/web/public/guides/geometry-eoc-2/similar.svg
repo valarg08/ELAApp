@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="Two similar rectangles, 3 by 4 and 9 by 12. Matching sides are in the same ratio, lengths scale by k and areas by k squared.">
+<title>Two similar rectangles, 3 by 4 and 9 by 12. Matching sides are in the same ratio, lengths scale by k and areas by k squared.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">Similar figures</text><path d="M55 160 L115 160 L115 205 L55 205 Z" class="ln"/><path d="M150 85 L330 85 L330 220 L150 220 Z" class="ln"/><text x="78" y="222" class="s">4</text><text x="38" y="188" class="s">3</text><text x="232" y="240" class="s">12</text><text x="132" y="158" class="s">9</text><text x="360" y="70" class="a">3/4 = 9/12, so the shapes are similar</text><text x="360" y="104" class="s">Keep the same order on both sides</text><text x="360" y="138">Cross multiply: a/b = c/d means ad = bc</text><text x="360" y="172" class="b">Lengths and perimeters × k</text><text x="360" y="206" class="b">Areas × k²</text>
+</svg>

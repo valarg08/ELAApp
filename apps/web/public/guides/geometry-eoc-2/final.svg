@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-label="The Geometry EOC Part 2 facts on one page: trapezoids, areas, similar figures, scale factor, the equation of a circle, distance, chords, inscribed angles, solids of revolution and polygon angle sums.">
+<title>The Geometry EOC Part 2 facts on one page: trapezoids, areas, similar figures, scale factor, the equation of a circle, distance, chords, inscribed angles, solids of revolution and polygon angle sums.</title>
+<style>
+text{font:15px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:17px}
+.s{font-size:13px;fill:#64748b}
+.n{font-size:14px;font-weight:700}
+.m{text-anchor:middle}
+.a{fill:#0f766e;font-weight:700}
+.o{fill:#c2410c;font-weight:700}
+.b{fill:#1d4ed8;font-weight:700}
+.ln{stroke:#334155;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.th{stroke:#2563eb;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dsh{stroke:#c2410c;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.ar{stroke:#334155;stroke-width:1.8;fill:none}
+.box{fill:none;stroke:#64748b;stroke-width:1.5}
+.dot{fill:#c2410c}
+@media (prefers-color-scheme:dark){
+text{fill:#e2e8f0}.s{fill:#94a3b8}.a{fill:#5eead4}.o{fill:#fdba74}.b{fill:#93c5fd}
+.ln,.ar{stroke:#e2e8f0}.box{stroke:#94a3b8}.th{stroke:#93c5fd}.dsh{stroke:#fdba74}.dot{fill:#fdba74}
+}
+</style>
+<text x="20" y="28" class="t">Everything on one page</text><rect x="20" y="48" width="600" height="24" rx="6" class="box"/><text x="32" y="65">Trapezoid</text><text x="240" y="65" class="a">midsegment ½(b₁ + b₂); area ½h(b₁ + b₂)</text><rect x="20" y="76" width="600" height="24" rx="6" class="box"/><text x="32" y="93">Regular polygon</text><text x="240" y="93" class="a">area = ½ × apothem × perimeter</text><rect x="20" y="104" width="600" height="24" rx="6" class="box"/><text x="32" y="121">Similar figures</text><text x="240" y="121" class="a">sides proportional; areas × k²</text><rect x="20" y="132" width="600" height="24" rx="6" class="box"/><text x="32" y="149">Scale factor k</text><text x="240" y="149" class="a">lengths × k, areas × k², volumes × k³</text><rect x="20" y="160" width="600" height="24" rx="6" class="box"/><text x="32" y="177">Circle</text><text x="240" y="177" class="a">(x − h)² + (y − k)² = r², centre (h, k)</text><rect x="20" y="188" width="600" height="24" rx="6" class="box"/><text x="32" y="205">Distance</text><text x="240" y="205" class="a">√(Δx² + Δy²); midpoint averages</text><rect x="20" y="216" width="600" height="24" rx="6" class="box"/><text x="32" y="233">Diameter ⊥ chord</text><text x="240" y="233" class="a">bisects the chord and its arc</text><rect x="20" y="244" width="600" height="24" rx="6" class="box"/><text x="32" y="261">Inscribed angle</text><text x="240" y="261" class="a">half its arc; 90° on a diameter</text><rect x="20" y="272" width="600" height="24" rx="6" class="box"/><text x="32" y="289">Spinning a shape</text><text x="240" y="289" class="a">rectangle → cylinder, triangle → cone</text><rect x="20" y="300" width="600" height="24" rx="6" class="box"/><text x="32" y="317">Polygon angles</text><text x="240" y="317" class="a">(s − 2) × 180°; exterior 360°</text>
+</svg>
