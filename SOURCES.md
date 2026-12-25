@@ -66,7 +66,48 @@ reuse their questions.
 | Digital SAT Math | College Board | `packages/shared/src/curriculum/sat.ts` holds the format, rules and content areas. Our area weights differ from the College Board's on purpose (sat-design.md §1 says how and why). The 200–800 estimate is ours: the College Board does not publish its conversion. |
 | AMC 10 | Mathematical Association of America | The Math track follows the AMC 10's format and topic spread (math-design.md). All problems are original AMC-style problems written for this platform. |
 
-## 3. Design
+## 3. The writing and Mental Math tracks
+
+Story Writing, Essay Writing and Mental Math are not built from videos: their lessons, prompts,
+rubrics and problems are written here. What follows is what they do lean on.
+
+### Story Writing and Essay Writing
+
+- **Mentor texts and lessons are our own.** The design chose original mentor texts over licensed
+  excerpts from published fiction, so the platform needs no rights clearance (DESIGN.md §15,
+  "Open decisions").
+- **The teaching devices are standard classroom ones**, in wide use and not taken from any single
+  author or scheme: the story mountain, the six conflict types, show-don't-tell, the five-step
+  lesson, the essay outline, and paragraph roles such as topic sentence, evidence and explanation.
+  The tools built around them — the trait picker, the mood picker, the POV simulator, the sentence
+  and essay maps — are our own.
+- **[Flesch–Kincaid grade level](https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests)**
+  (Kincaid et al., 1975) — the published formula `0.39 × words/sentence + 11.8 × syllables/word −
+  15.59`, implemented in `packages/writing-analysis/src/analyzers/stats.ts`. It is shown to teachers
+  only, never to a student as a score.
+- **The rest of the analysis is our own rules and word lists** — filter words, telling phrases,
+  point of view, tense, dialogue punctuation, the sense lexicon of about 280 base words. No
+  third-party NLP library is used; `packages/writing-analysis` has no dependencies.
+
+### Mental Math
+
+- **Original problems only.** No copied worksheets and no competition problems
+  (mental-math-design.md, Part 10).
+- **The methods are traditional mental arithmetic**, taught widely in schools and belonging to no
+  one: number bonds, doubling and halving, compensation, benchmark numbers, divisibility rules,
+  estimation, the ×9 / ×11 / ×99 patterns, squares and the difference of squares.
+- **Unit 14, "Vedic Tricks, Explained"**, teaches two of the Vedic sutras — "all from 9 and the last
+  from 10" (Nikhilam) and "vertically and crosswise" (Urdhva-Tiryagbhyam). These are traditional
+  techniques; the usual citation for the sutra names is Bharati Krishna Tirtha's *Vedic Mathematics*
+  (1965). Our lessons prove each one with algebra rather than presenting it as magic, which is the
+  track's rule: never call a pattern "magic", always say why it works.
+
+### Math (AMC 10), PSAT and SAT
+
+Original problems throughout, shaped by the exam frameworks in §2. The PSAT study guides are the one
+place a video sits behind the notes, and those are listed in §1.
+
+## 4. Design
 
 | Thing | Source |
 | --- | --- |
@@ -75,7 +116,7 @@ reuse their questions.
 | Typeface | The reader's own system UI font (`system-ui`); no font is bundled or fetched. |
 | Maths typesetting | [KaTeX](https://katex.org/) (MIT). |
 
-## 4. Software
+## 5. Software
 
 The app is built on open-source software. The full, exact list is in the `package.json` files and
 `pnpm-lock.yaml`; the main pieces are:
