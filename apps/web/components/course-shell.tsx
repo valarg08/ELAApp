@@ -13,6 +13,7 @@ import type { ReactNode } from 'react';
 import { serverApi } from '@/lib/server-api';
 import { SidePanel } from './course-frame';
 import { navFocus } from './course-styles';
+import { GuideNav } from './guide-nav';
 import { PSAT_GUIDES } from '@/features/math/psat-guides';
 import { MathFactSheets, PsatReviewLink } from './math-fact-sheets';
 import { MentalCheatSheets } from './mental-cheat-sheets';
@@ -162,47 +163,7 @@ export async function CourseShell({
           );
         })}
       </ol>
-      {track === 'PSAT' && (
-        <div className="mt-4 border-t border-brand/30 pt-3">
-          <h3 id="psat-guides" className="px-2 text-xs font-semibold text-muted uppercase">
-            Study guides
-          </h3>
-          <ul aria-labelledby="psat-guides" className="mt-1 flex flex-col gap-1">
-            {GUIDE_NAV.map((g) => (
-              <li key={g.href}>
-                <Link
-                  href={g.href}
-                  aria-current={g.href === navCurrent ? 'page' : undefined}
-                  className={`flex min-h-9 items-center gap-2 rounded-xl px-2 py-1 text-sm hover:bg-brand/10 ${navFocus} ${g.href === navCurrent ? 'bg-brand/10 font-semibold' : ''}`}
-                >
-                  <span aria-hidden="true" className="w-4 shrink-0">
-                    {g.icon}
-                  </span>
-                  {g.title}
-                </Link>
-                {g.subs.length > 0 && navCurrent?.startsWith(g.href) && (
-                  <ol
-                    aria-label={`${g.title} sub-modules`}
-                    className="mt-1 mb-2 ml-6 border-l border-brand/30"
-                  >
-                    {g.subs.map((sub, i) => (
-                      <li key={sub.href}>
-                        <Link
-                          href={sub.href}
-                          aria-current={sub.href === navCurrent ? 'page' : undefined}
-                          className={`-ml-px flex min-h-11 items-center border-l-2 py-1.5 pl-3 text-sm hover:underline ${navFocus} ${sub.href === navCurrent ? 'border-brand font-semibold' : 'border-transparent'}`}
-                        >
-                          {i + 1}. {sub.title}
-                        </Link>
-                      </li>
-                    ))}
-                  </ol>
-                )}
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
+      {track === 'PSAT' && <GuideNav items={GUIDE_NAV} current={navCurrent} />}
     </nav>
   );
 
