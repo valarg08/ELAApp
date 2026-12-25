@@ -1,6 +1,6 @@
 import type { GuideProblem } from './guide-problem';
 
-/** 25 problems per Equations with Fractions chapter, simple to complex: 1–8 warm-up, 9–17 core, 18–25 challenge. Generated from small templates, so every answer is computed. */
+/** 25 problems per Equations with Fractions chapter, simple to complex: 1–8 warm-up, 9–17 core, 18–25 challenge; Multiplying fractions has 50 (16 warm-up, 18 core, 16 challenge). Generated from small templates, so every answer is computed. */
 export const FRACTION_EQUATIONS_PROBLEMS: Record<string, GuideProblem[]> = {
   lcm: [
     {
@@ -1653,6 +1653,528 @@ export const FRACTION_EQUATIONS_PROBLEMS: Record<string, GuideProblem[]> = {
         'Put x = 5 in the right side.',
         'The right side is 3, and the left side matches it.',
         'Answer: 3',
+      ],
+    },
+  ],
+  multiply: [
+    {
+      q: 'Work out 1/2 × 5/7. Write it as a fraction.',
+      a: '5/14',
+      form: 'fraction',
+      steps: [
+        'Multiply the top numbers: 1 × 5 = 5.',
+        'Multiply the bottom numbers: 2 × 7 = 14.',
+        'Answer: 5/14',
+      ],
+    },
+    {
+      q: 'Work out 4 × 1/5. Write it as a fraction.',
+      a: '4/5',
+      form: 'fraction',
+      steps: [
+        'A whole number is a fraction over 1: 4 is 4/1.',
+        'Multiply the top numbers: 4 × 1 = 4. The bottom stays 5.',
+        'Answer: 4/5',
+      ],
+    },
+    {
+      q: 'What is 2/3 of 15?',
+      a: '10',
+      steps: [
+        '"Of" means multiply, so this is 2/3 × 15.',
+        'Divide by the bottom number: 15 ÷ 3 = 5.',
+        'Multiply by the top number: 5 × 2 = 10.',
+        'Answer: 10',
+      ],
+    },
+    {
+      q: 'Work out 4/7 × 5/9. Write it as a fraction.',
+      a: '20/63',
+      form: 'fraction',
+      steps: [
+        'Multiply the top numbers: 4 × 5 = 20.',
+        'Multiply the bottom numbers: 7 × 9 = 63.',
+        'Answer: 20/63',
+      ],
+    },
+    {
+      q: 'Work out 14 × 5/8. Write it as a fraction.',
+      a: '35/4',
+      form: 'fraction',
+      steps: [
+        'A whole number is a fraction over 1: 14 is 14/1.',
+        'Multiply the top numbers: 14 × 5 = 70. The bottom stays 8.',
+        'Divide top and bottom by 2: 35/4.',
+        'Answer: 35/4',
+      ],
+    },
+    {
+      q: 'What is 3/5 of 25?',
+      a: '15',
+      steps: [
+        '"Of" means multiply, so this is 3/5 × 25.',
+        'Divide by the bottom number: 25 ÷ 5 = 5.',
+        'Multiply by the top number: 5 × 3 = 15.',
+        'Answer: 15',
+      ],
+    },
+    {
+      q: 'Work out 1/3 × 1/2. Write it as a fraction.',
+      a: '1/6',
+      form: 'fraction',
+      steps: [
+        'Multiply the top numbers: 1 × 1 = 1.',
+        'Multiply the bottom numbers: 3 × 2 = 6.',
+        'Answer: 1/6',
+      ],
+    },
+    {
+      q: 'Work out 9 × 5/6. Write it as a fraction.',
+      a: '15/2',
+      form: 'fraction',
+      steps: [
+        'A whole number is a fraction over 1: 9 is 9/1.',
+        'Multiply the top numbers: 9 × 5 = 45. The bottom stays 6.',
+        'Divide top and bottom by 3: 15/2.',
+        'Answer: 15/2',
+      ],
+    },
+    {
+      q: 'What is 2/3 of 9?',
+      a: '6',
+      steps: [
+        '"Of" means multiply, so this is 2/3 × 9.',
+        'Divide by the bottom number: 9 ÷ 3 = 3.',
+        'Multiply by the top number: 3 × 2 = 6.',
+        'Answer: 6',
+      ],
+    },
+    {
+      q: 'Work out 3/7 × 1/2. Write it as a fraction.',
+      a: '3/14',
+      form: 'fraction',
+      steps: [
+        'Multiply the top numbers: 3 × 1 = 3.',
+        'Multiply the bottom numbers: 7 × 2 = 14.',
+        'Answer: 3/14',
+      ],
+    },
+    {
+      q: 'Work out 9 × 1/5. Write it as a fraction.',
+      a: '9/5',
+      form: 'fraction',
+      steps: [
+        'A whole number is a fraction over 1: 9 is 9/1.',
+        'Multiply the top numbers: 9 × 1 = 9. The bottom stays 5.',
+        'Answer: 9/5',
+      ],
+    },
+    {
+      q: 'What is 2/3 of 12?',
+      a: '8',
+      steps: [
+        '"Of" means multiply, so this is 2/3 × 12.',
+        'Divide by the bottom number: 12 ÷ 3 = 4.',
+        'Multiply by the top number: 4 × 2 = 8.',
+        'Answer: 8',
+      ],
+    },
+    {
+      q: 'Work out 1/7 × 1/11. Write it as a fraction.',
+      a: '1/77',
+      form: 'fraction',
+      steps: [
+        'Multiply the top numbers: 1 × 1 = 1.',
+        'Multiply the bottom numbers: 7 × 11 = 77.',
+        'Answer: 1/77',
+      ],
+    },
+    {
+      q: 'Work out 2 × 2/3. Write it as a fraction.',
+      a: '4/3',
+      form: 'fraction',
+      steps: [
+        'A whole number is a fraction over 1: 2 is 2/1.',
+        'Multiply the top numbers: 2 × 2 = 4. The bottom stays 3.',
+        'Answer: 4/3',
+      ],
+    },
+    {
+      q: 'What is 1/3 of 9?',
+      a: '3',
+      steps: [
+        '"Of" means multiply, so this is 1/3 × 9.',
+        'Divide by the bottom number: 9 ÷ 3 = 3.',
+        'Multiply by the top number: 3 × 1 = 3.',
+        'Answer: 3',
+      ],
+    },
+    {
+      q: 'Work out 5/9 × 2/3. Write it as a fraction.',
+      a: '10/27',
+      form: 'fraction',
+      steps: [
+        'Multiply the top numbers: 5 × 2 = 10.',
+        'Multiply the bottom numbers: 9 × 3 = 27.',
+        'Answer: 10/27',
+      ],
+    },
+    {
+      q: 'Work out 2/3 × 1/4. Cancel first if you can. Write it as a fraction.',
+      a: '1/6',
+      form: 'fraction',
+      steps: [
+        '2 and 4 both divide by 2.',
+        'That leaves 1/3 × 1/2.',
+        'Multiply across: 1 × 1 = 1 on top, 3 × 2 = 6 underneath.',
+        'Answer: 1/6',
+      ],
+    },
+    {
+      q: 'Work out 3 1/3 × 2/3. Write it as a fraction.',
+      a: '20/9',
+      form: 'fraction',
+      steps: [
+        'Change the mixed number to an improper fraction: 3 × 3 + 1 = 10, so 3 1/3 is 10/3.',
+        'Multiply across: 10 × 2 = 20 on top, 3 × 3 = 9 underneath.',
+        'Answer: 20/9',
+      ],
+    },
+    {
+      q: 'Work out (1/2)². Write it as a fraction.',
+      a: '1/4',
+      form: 'fraction',
+      steps: [
+        'Squaring a fraction squares the top and the bottom.',
+        '1 × 1 = 1 and 2 × 2 = 4.',
+        'Answer: 1/4',
+      ],
+    },
+    {
+      q: 'Work out 1/3 × 1/2 × 1/8. Write it as a fraction.',
+      a: '1/48',
+      form: 'fraction',
+      steps: [
+        'Multiply all the top numbers: 1 × 1 × 1 = 1.',
+        'Multiply all the bottom numbers: 3 × 2 × 8 = 48.',
+        'Answer: 1/48',
+      ],
+    },
+    {
+      q: 'What is 1/2 of 16?',
+      a: '8',
+      steps: [
+        '"Of" means multiply, so this is 1/2 × 16.',
+        'Divide by the bottom number: 16 ÷ 2 = 8.',
+        'Multiply by the top number: 8 × 1 = 8.',
+        'Answer: 8',
+      ],
+    },
+    {
+      q: 'Work out 3/4 × 1/6. Cancel first if you can. Write it as a fraction.',
+      a: '1/8',
+      form: 'fraction',
+      steps: [
+        '3 and 6 both divide by 3.',
+        'That leaves 1/4 × 1/2.',
+        'Multiply across: 1 × 1 = 1 on top, 4 × 2 = 8 underneath.',
+        'Answer: 1/8',
+      ],
+    },
+    {
+      q: 'Work out 2 2/5 × 1/3. Write it as a fraction.',
+      a: '4/5',
+      form: 'fraction',
+      steps: [
+        'Change the mixed number to an improper fraction: 2 × 5 + 2 = 12, so 2 2/5 is 12/5.',
+        'Multiply across: 12 × 1 = 12 on top, 5 × 3 = 15 underneath.',
+        'Divide top and bottom by 3: 4/5.',
+        'Answer: 4/5',
+      ],
+    },
+    {
+      q: 'Work out (1/3)². Write it as a fraction.',
+      a: '1/9',
+      form: 'fraction',
+      steps: [
+        'Squaring a fraction squares the top and the bottom.',
+        '1 × 1 = 1 and 3 × 3 = 9.',
+        'Answer: 1/9',
+      ],
+    },
+    {
+      q: 'Work out 3/4 × 1/2 × 4/5. Write it as a fraction.',
+      a: '3/10',
+      form: 'fraction',
+      steps: [
+        'Multiply all the top numbers: 3 × 1 × 4 = 12.',
+        'Multiply all the bottom numbers: 4 × 2 × 5 = 40.',
+        'Divide top and bottom by 4: 3/10.',
+        'Answer: 3/10',
+      ],
+    },
+    {
+      q: 'What is 1/10 of 80?',
+      a: '8',
+      steps: [
+        '"Of" means multiply, so this is 1/10 × 80.',
+        'Divide by the bottom number: 80 ÷ 10 = 8.',
+        'Multiply by the top number: 8 × 1 = 8.',
+        'Answer: 8',
+      ],
+    },
+    {
+      q: 'Work out 3/5 × 2/9. Cancel first if you can. Write it as a fraction.',
+      a: '2/15',
+      form: 'fraction',
+      steps: [
+        '3 and 9 both divide by 3.',
+        'That leaves 1/5 × 2/3.',
+        'Multiply across: 1 × 2 = 2 on top, 5 × 3 = 15 underneath.',
+        'Answer: 2/15',
+      ],
+    },
+    {
+      q: 'Work out 2 3/5 × 3/5. Write it as a fraction.',
+      a: '39/25',
+      form: 'fraction',
+      steps: [
+        'Change the mixed number to an improper fraction: 2 × 5 + 3 = 13, so 2 3/5 is 13/5.',
+        'Multiply across: 13 × 3 = 39 on top, 5 × 5 = 25 underneath.',
+        'Answer: 39/25',
+      ],
+    },
+    {
+      q: 'Work out (1/7)². Write it as a fraction.',
+      a: '1/49',
+      form: 'fraction',
+      steps: [
+        'Squaring a fraction squares the top and the bottom.',
+        '1 × 1 = 1 and 7 × 7 = 49.',
+        'Answer: 1/49',
+      ],
+    },
+    {
+      q: 'Work out 2/3 × 2/3 × 1/8. Write it as a fraction.',
+      a: '1/18',
+      form: 'fraction',
+      steps: [
+        'Multiply all the top numbers: 2 × 2 × 1 = 4.',
+        'Multiply all the bottom numbers: 3 × 3 × 8 = 72.',
+        'Divide top and bottom by 4: 1/18.',
+        'Answer: 1/18',
+      ],
+    },
+    {
+      q: 'What is 1/5 of 10?',
+      a: '2',
+      steps: [
+        '"Of" means multiply, so this is 1/5 × 10.',
+        'Divide by the bottom number: 10 ÷ 5 = 2.',
+        'Multiply by the top number: 2 × 1 = 2.',
+        'Answer: 2',
+      ],
+    },
+    {
+      q: 'Work out 2/3 × 5/6. Cancel first if you can. Write it as a fraction.',
+      a: '5/9',
+      form: 'fraction',
+      steps: [
+        '2 and 6 both divide by 2.',
+        'That leaves 1/3 × 5/3.',
+        'Multiply across: 1 × 5 = 5 on top, 3 × 3 = 9 underneath.',
+        'Answer: 5/9',
+      ],
+    },
+    {
+      q: 'Work out 2 1/2 × 1/2. Write it as a fraction.',
+      a: '5/4',
+      form: 'fraction',
+      steps: [
+        'Change the mixed number to an improper fraction: 2 × 2 + 1 = 5, so 2 1/2 is 5/2.',
+        'Multiply across: 5 × 1 = 5 on top, 2 × 2 = 4 underneath.',
+        'Answer: 5/4',
+      ],
+    },
+    {
+      q: 'Work out (3/4)². Write it as a fraction.',
+      a: '9/16',
+      form: 'fraction',
+      steps: [
+        'Squaring a fraction squares the top and the bottom.',
+        '3 × 3 = 9 and 4 × 4 = 16.',
+        'Answer: 9/16',
+      ],
+    },
+    {
+      q: 'Work out −1/4 × −3/7. Write it as a fraction.',
+      a: '3/28',
+      form: 'fraction',
+      steps: [
+        'Both factors are negative, so the answer is positive.',
+        'Multiply the numbers without their signs: 1 × 3 = 3 over 4 × 7 = 28.',
+        'Both minus signs have cancelled, so the answer is 3/28.',
+        'Answer: 3/28',
+      ],
+    },
+    {
+      q: 'Fill the gap: 1/4 × ? = 1/6. Write it as a fraction.',
+      a: '2/3',
+      form: 'fraction',
+      steps: [
+        'Dividing by 1/4 is the same as multiplying by its reciprocal 4.',
+        'So the missing fraction is 1/6 × 4.',
+        'Multiply across and cancel: 2/3.',
+        'Answer: 2/3',
+      ],
+    },
+    {
+      q: 'What is 1/5 of 1/4 of 100?',
+      a: '5',
+      steps: [
+        'Work from the right: 1/4 of 100 is 100 ÷ 4 × 1 = 25.',
+        'Then 1/5 of 25 is 25 ÷ 5 × 1 = 5.',
+        'Answer: 5',
+      ],
+    },
+    {
+      q: 'Work out 5/9 × −1/5. Write it as a fraction.',
+      a: '-1/9',
+      form: 'fraction',
+      steps: [
+        'One factor is negative and one is positive, so the answer is negative.',
+        'Multiply the numbers without their signs: 5 × 1 = 5 over 9 × 5 = 45.',
+        'Divide top and bottom by 5: 1/9.',
+        'Put the minus sign back: −1/9.',
+        'Answer: −1/9',
+      ],
+    },
+    {
+      q: 'Work out 2/3 × 7/8. Cancel first if you can. Write it as a fraction.',
+      a: '7/12',
+      form: 'fraction',
+      steps: [
+        '2 and 8 both divide by 2.',
+        'That leaves 1/3 × 7/4.',
+        'Multiply across: 1 × 7 = 7 on top, 3 × 4 = 12 underneath.',
+        'Answer: 7/12',
+      ],
+    },
+    {
+      q: 'Work out −7/8 × 1/4. Write it as a fraction.',
+      a: '-7/32',
+      form: 'fraction',
+      steps: [
+        'One factor is negative and one is positive, so the answer is negative.',
+        'Multiply the numbers without their signs: 7 × 1 = 7 over 8 × 4 = 32.',
+        'Put the minus sign back: −7/32.',
+        'Answer: −7/32',
+      ],
+    },
+    {
+      q: 'Fill the gap: 4/5 × ? = 8/35. Write it as a fraction.',
+      a: '2/7',
+      form: 'fraction',
+      steps: [
+        'Dividing by 4/5 is the same as multiplying by its reciprocal 5/4.',
+        'So the missing fraction is 8/35 × 5/4.',
+        'Multiply across and cancel: 2/7.',
+        'Answer: 2/7',
+      ],
+    },
+    {
+      q: 'What is 1/2 of 4/5 of 10?',
+      a: '4',
+      steps: [
+        'Work from the right: 4/5 of 10 is 10 ÷ 5 × 4 = 8.',
+        'Then 1/2 of 8 is 8 ÷ 2 × 1 = 4.',
+        'Answer: 4',
+      ],
+    },
+    {
+      q: 'Work out −4/5 × −2/3. Write it as a fraction.',
+      a: '8/15',
+      form: 'fraction',
+      steps: [
+        'Both factors are negative, so the answer is positive.',
+        'Multiply the numbers without their signs: 4 × 2 = 8 over 5 × 3 = 15.',
+        'Both minus signs have cancelled, so the answer is 8/15.',
+        'Answer: 8/15',
+      ],
+    },
+    {
+      q: 'Work out 4/5 × 1/4. Cancel first if you can. Write it as a fraction.',
+      a: '1/5',
+      form: 'fraction',
+      steps: [
+        '4 and 4 both divide by 4.',
+        'That leaves 1/5 × 1.',
+        'Multiply across: 1 × 1 = 1 on top, 5 × 1 = 5 underneath.',
+        'Answer: 1/5',
+      ],
+    },
+    {
+      q: 'Work out 2/3 × −2/5. Write it as a fraction.',
+      a: '-4/15',
+      form: 'fraction',
+      steps: [
+        'One factor is negative and one is positive, so the answer is negative.',
+        'Multiply the numbers without their signs: 2 × 2 = 4 over 3 × 5 = 15.',
+        'Put the minus sign back: −4/15.',
+        'Answer: −4/15',
+      ],
+    },
+    {
+      q: 'Fill the gap: 2/3 × ? = 8/21. Write it as a fraction.',
+      a: '4/7',
+      form: 'fraction',
+      steps: [
+        'Dividing by 2/3 is the same as multiplying by its reciprocal 3/2.',
+        'So the missing fraction is 8/21 × 3/2.',
+        'Multiply across and cancel: 4/7.',
+        'Answer: 4/7',
+      ],
+    },
+    {
+      q: 'What is 1/2 of 3/4 of 48?',
+      a: '18',
+      steps: [
+        'Work from the right: 3/4 of 48 is 48 ÷ 4 × 3 = 36.',
+        'Then 1/2 of 36 is 36 ÷ 2 × 1 = 18.',
+        'Answer: 18',
+      ],
+    },
+    {
+      q: 'Work out −5/8 × −1/4. Write it as a fraction.',
+      a: '5/32',
+      form: 'fraction',
+      steps: [
+        'Both factors are negative, so the answer is positive.',
+        'Multiply the numbers without their signs: 5 × 1 = 5 over 8 × 4 = 32.',
+        'Both minus signs have cancelled, so the answer is 5/32.',
+        'Answer: 5/32',
+      ],
+    },
+    {
+      q: 'Work out 1/8 × 8/9. Cancel first if you can. Write it as a fraction.',
+      a: '1/9',
+      form: 'fraction',
+      steps: [
+        '8 and 8 both divide by 8.',
+        'That leaves 1 × 1/9.',
+        'Multiply across: 1 × 1 = 1 on top, 1 × 9 = 9 underneath.',
+        'Answer: 1/9',
+      ],
+    },
+    {
+      q: 'Work out −1/4 × 5/7. Write it as a fraction.',
+      a: '-5/28',
+      form: 'fraction',
+      steps: [
+        'One factor is negative and one is positive, so the answer is negative.',
+        'Multiply the numbers without their signs: 1 × 5 = 5 over 4 × 7 = 28.',
+        'Put the minus sign back: −5/28.',
+        'Answer: −5/28',
       ],
     },
   ],

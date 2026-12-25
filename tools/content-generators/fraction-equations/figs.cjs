@@ -143,3 +143,29 @@ svg(
 );
 
 console.log('written fraction-equation diagrams');
+
+// 8. Multiplying fractions: an area model for 2/3 × 4/5 (our own chapter).
+// The three shaded parts do not overlap, so the 8 boxes of the answer keep a colour of their own.
+svg(
+  'multiply',
+  'Multiplying two fractions with an area model. A rectangle is cut into 3 rows and 5 columns, giving 15 small boxes. The 8 boxes that are in both the first 2 rows and the first 4 columns are shaded orange: they are two thirds of four fifths, so 2/3 × 4/5 is 8 over 15. Multiply 2 by 4 for the top and 3 by 5 for the bottom.',
+  `<text class="t" x="20" y="28">Multiply across the top, multiply across the bottom</text>
+<rect class="fh" x="40" y="44" width="160" height="112"/>
+<rect class="fa" x="40" y="156" width="160" height="56"/>
+<rect class="fb" x="200" y="44" width="40" height="112"/>
+<rect class="l" x="40" y="44" width="200" height="168"/>
+<line class="d" x1="80" y1="44" x2="80" y2="212"/>
+<line class="d" x1="120" y1="44" x2="120" y2="212"/>
+<line class="d" x1="160" y1="44" x2="160" y2="212"/>
+<line class="d" x1="200" y1="44" x2="200" y2="212"/>
+<line class="d" x1="40" y1="100" x2="240" y2="100"/>
+<line class="d" x1="40" y1="156" x2="240" y2="156"/>
+<text class="s" x="140" y="234" text-anchor="middle">4 of the 5 columns across</text>
+<text class="big" x="268" y="74">2/3 × 4/5 = 8/15</text>
+<text class="ht" x="268" y="108">orange: the 8 boxes in both strips</text>
+<text class="bt" x="268" y="136">blue: in the 2 rows only</text>
+<text class="at" x="268" y="164">teal: in the 4 columns only</text>
+<text class="s" x="268" y="196">top: 2 × 4 = 8</text>
+<text class="s" x="268" y="218">bottom: 3 × 5 = 15</text>
+<text class="s" x="268" y="240">Cancel a common factor first and the numbers stay small.</text>`,
+);

@@ -7,7 +7,9 @@ const { sg } = require('../quadratics/lib.cjs');
 
 const ROOT = path.resolve(__dirname, '../../..');
 const M = '−';
-const ORDER = ['lcm', 'clear', 'solve', 'single', 'cross', 'parens', 'check'];
+const ORDER = ['lcm', 'clear', 'solve', 'single', 'cross', 'parens', 'check', 'multiply'];
+// Our own chapter: 50 problems instead of the 25 the video's chapters get.
+const SIZE = { multiply: 50 };
 // Florida B.E.S.T. codes, checked against FLDOE material: MA.6.NSO.3.1 (GCF and LCM) and MA.8.AR.2.1
 // (multi-step linear equations with rational coefficients, variables on both sides). A teacher should
 // still check that each chapter fits its code.
@@ -19,6 +21,7 @@ const STD = {
   cross: 'MA.8.AR.2.1',
   parens: 'MA.8.AR.2.1',
   check: 'MA.8.AR.2.1',
+  multiply: 'MA.6.NSO.2.2',
 };
 
 // The video's own examples stay in the notes. No practice question may repeat one.
@@ -265,11 +268,13 @@ function pick(items, n, seen, label) {
   }
   throw new Error(`${label}: only ${out.length} of ${n}`);
 }
-function bands({ warm, core, chal }, label, seen) {
+function bands({ warm, core, chal }, label, seen, size = 25) {
+  // Simple to complex in three tiers; a 50-problem chapter keeps the same shape.
+  const [w, c, h] = size === 50 ? [16, 18, 16] : [8, 9, 8];
   return [
-    ...pick(warm, 8, seen, `${label} warm`),
-    ...pick(core, 9, seen, `${label} core`),
-    ...pick(chal, 8, seen, `${label} challenge`),
+    ...pick(warm, w, seen, `${label} warm`),
+    ...pick(core, c, seen, `${label} core`),
+    ...pick(chal, h, seen, `${label} challenge`),
   ];
 }
 const setup = (L, name) => ({ p: L === 'psat', R: mk(rng(`${L}:${name}`)) });
@@ -957,7 +962,202 @@ function check(L) {
   return { warm, core, chal };
 }
 
-const BUILD = { lcm, clear, solve, single, cross, parens, check };
+// ───────── 8. Multiplying fractions (our own chapter, not from the video) ─────────
+// 50 problems a level. Every product is worked out twice: once by the steps the student reads and
+// once with qmul, and a question is dropped if the two disagree.
+function multiply(L) {
+  const { p, R } = setup(L, 'multiply');
+  /** A fraction as the student sees it: 3/4, −3/4, or a whole number. */
+  const fr = ([n, d]) => (d === 1 ? sg(n) : `${n < 0 ? M : ''}${Math.abs(n)}/${d}`);
+  /** A proper fraction in lowest terms, or null. */
+  const proper = (dens) => {
+    const d = R.pk(dens);
+    const n = R.ri(1, d - 1);
+    return gcd(n, d) === 1 ? [n, d] : null;
+  };
+  /** Checks the steps' answer against qmul before the question is kept. */
+  const agree = (r, ...fs) =>
+    qeq(
+      r,
+      fs.reduce((acc, f) => qmul(acc, f), q(1)),
+    );
+  const lowest = (raw, r) =>
+    raw[0] === r[0] && raw[1] === r[1]
+      ? []
+      : [`Divide top and bottom by ${gcd(Math.abs(raw[0]), raw[1])}: ${fr(r)}.`];
+
+  const simple = many(20, () => {
+    const x = proper([2, 3, 4, 5, 6, 7, 8, 9]);
+    const y = proper([2, 3, 5, 7, 9, 11]);
+    if (!x || !y) return null;
+    // Nothing cancels across: these are the warm-ups.
+    if (gcd(x[0], y[1]) !== 1 || gcd(y[0], x[1]) !== 1) return null;
+    const raw = [x[0] * y[0], x[1] * y[1]];
+    const r = q(raw[0], raw[1]);
+    if (!agree(r, x, y)) return null;
+    return P(`Work out ${fr(x)} × ${fr(y)}.${askF(r)}`, F(r), [
+      `Multiply the top numbers: ${x[0]} × ${y[0]} = ${raw[0]}.`,
+      `Multiply the bottom numbers: ${x[1]} × ${y[1]} = ${raw[1]}.`,
+      ...(raw[1] === r[1] ? [] : lowest(raw, r)),
+    ]);
+  });
+
+  const wholeTimes = many(18, () => {
+    const x = proper([2, 3, 4, 5, 6, 8, 9, 10]);
+    if (!x) return null;
+    const k = R.ri(2, p ? 15 : 10);
+    const raw = [k * x[0], x[1]];
+    const r = q(raw[0], raw[1]);
+    if (!agree(r, q(k), x)) return null;
+    return P(`Work out ${k} × ${fr(x)}.${askF(r)}`, F(r), [
+      `A whole number is a fraction over 1: ${k} is ${k}/1.`,
+      `Multiply the top numbers: ${k} × ${x[0]} = ${raw[0]}. The bottom stays ${x[1]}.`,
+      ...lowest(raw, r),
+    ]);
+  });
+
+  const ofQty = many(18, () => {
+    const x = proper([2, 3, 4, 5, 6, 8, 10]);
+    if (!x) return null;
+    const m = x[1] * R.ri(2, p ? 12 : 8);
+    const v = (m / x[1]) * x[0];
+    if (!qeq(q(v), qmul(q(m), x))) return null;
+    return P(`What is ${fr(x)} of ${m}?`, I(v), [
+      `"Of" means multiply, so this is ${fr(x)} × ${m}.`,
+      `Divide by the bottom number: ${m} ÷ ${x[1]} = ${m / x[1]}.`,
+      `Multiply by the top number: ${m / x[1]} × ${x[0]} = ${v}.`,
+    ]);
+  });
+
+  const cancel = many(22, () => {
+    const x = proper([3, 4, 5, 6, 8, 9]);
+    const y = proper([4, 6, 8, 9, 10, 12]);
+    if (!x || !y) return null;
+    const g1 = gcd(x[0], y[1]);
+    const g2 = gcd(y[0], x[1]);
+    if (g1 === 1 && g2 === 1) return null;
+    const an = x[0] / g1;
+    const dd = y[1] / g1;
+    const cn = y[0] / g2;
+    const bd = x[1] / g2;
+    const raw = [an * cn, bd * dd];
+    const r = q(raw[0], raw[1]);
+    if (!agree(r, x, y)) return null;
+    const cuts = [];
+    if (g1 > 1) cuts.push(`${x[0]} and ${y[1]} both divide by ${g1}`);
+    if (g2 > 1) cuts.push(`${y[0]} and ${x[1]} both divide by ${g2}`);
+    return P(`Work out ${fr(x)} × ${fr(y)}. Cancel first if you can.${askF(r)}`, F(r), [
+      `${cuts.join(', and ')}.`,
+      `That leaves ${fr([an, bd])} × ${fr([cn, dd])}.`,
+      `Multiply across: ${an} × ${cn} = ${raw[0]} on top, ${bd} × ${dd} = ${raw[1]} underneath.`,
+      ...lowest(raw, r),
+    ]);
+  });
+
+  const three = many(18, () => {
+    const fs = [proper([2, 3, 4, 5, 6]), proper([2, 3, 4, 5, 7]), proper([2, 3, 5, 6, 8])];
+    if (fs.some((f) => !f)) return null;
+    const tops = fs.map((f) => f[0]);
+    const bots = fs.map((f) => f[1]);
+    const raw = [tops.reduce((a, b) => a * b), bots.reduce((a, b) => a * b)];
+    const r = q(raw[0], raw[1]);
+    if (!agree(r, ...fs)) return null;
+    return P(`Work out ${fs.map(fr).join(' × ')}.${askF(r)}`, F(r), [
+      `Multiply all the top numbers: ${tops.join(' × ')} = ${raw[0]}.`,
+      `Multiply all the bottom numbers: ${bots.join(' × ')} = ${raw[1]}.`,
+      ...lowest(raw, r),
+    ]);
+  });
+
+  const square = many(16, () => {
+    const x = proper([2, 3, 4, 5, 6, 7, 8, 9, 10]);
+    if (!x) return null;
+    const r = q(x[0] * x[0], x[1] * x[1]);
+    if (!agree(r, x, x)) return null;
+    return P(`Work out (${fr(x)})².${askF(r)}`, F(r), [
+      `Squaring a fraction squares the top and the bottom.`,
+      `${x[0]} × ${x[0]} = ${x[0] * x[0]} and ${x[1]} × ${x[1]} = ${x[1] * x[1]}.`,
+    ]);
+  });
+
+  const mixedNum = many(22, () => {
+    const w = R.ri(1, p ? 4 : 3);
+    const x = proper([2, 3, 4, 5]);
+    const y = proper([2, 3, 4, 5, 6]);
+    if (!x || !y) return null;
+    const imp = [w * x[1] + x[0], x[1]];
+    const raw = [imp[0] * y[0], imp[1] * y[1]];
+    const r = q(raw[0], raw[1]);
+    if (!agree(r, q(imp[0], imp[1]), y)) return null;
+    return P(`Work out ${w} ${fr(x)} × ${fr(y)}.${askF(r)}`, F(r), [
+      `Change the mixed number to an improper fraction: ${w} × ${x[1]} + ${x[0]} = ${imp[0]}, so ${w} ${fr(x)} is ${fr(imp)}.`,
+      `Multiply across: ${imp[0]} × ${y[0]} = ${raw[0]} on top, ${imp[1]} × ${y[1]} = ${raw[1]} underneath.`,
+      ...lowest(raw, r),
+    ]);
+  });
+
+  const negative = many(18, () => {
+    const x = proper([3, 4, 5, 6, 8, 9]);
+    const y = proper([2, 3, 4, 5, 7, 9]);
+    if (!x || !y) return null;
+    const s1 = R.pk([1, -1]);
+    const s2 = R.pk([1, -1]);
+    if (s1 > 0 && s2 > 0) return null;
+    const a = [s1 * x[0], x[1]];
+    const b = [s2 * y[0], y[1]];
+    const raw = [a[0] * b[0], a[1] * b[1]];
+    const r = q(raw[0], raw[1]);
+    if (!agree(r, a, b)) return null;
+    return P(`Work out ${fr(a)} × ${fr(b)}.${askF(r)}`, F(r), [
+      s1 * s2 < 0
+        ? 'One factor is negative and one is positive, so the answer is negative.'
+        : 'Both factors are negative, so the answer is positive.',
+      `Multiply the numbers without their signs: ${x[0]} × ${y[0]} = ${x[0] * y[0]} over ${x[1]} × ${y[1]} = ${x[1] * y[1]}.`,
+      ...lowest([Math.abs(raw[0]), raw[1]], [Math.abs(r[0]), r[1]]),
+      r[0] < 0
+        ? `Put the minus sign back: ${fr(r)}.`
+        : `Both minus signs have cancelled, so the answer is ${fr(r)}.`,
+    ]);
+  });
+
+  const missing = many(18, () => {
+    const x = proper([2, 3, 4, 5, 6, 8]);
+    const y = proper([3, 4, 5, 7, 9]);
+    if (!x || !y) return null;
+    const pr = qmul(x, y);
+    if (pr[1] === 1) return null;
+    if (!agree(pr, x, y)) return null;
+    return P(`Fill the gap: ${fr(x)} × ? = ${fr(pr)}.${askF(y)}`, F(y), [
+      `Dividing by ${fr(x)} is the same as multiplying by its reciprocal ${fr([x[1], x[0]])}.`,
+      `So the missing fraction is ${fr(pr)} × ${fr([x[1], x[0]])}.`,
+      `Multiply across and cancel: ${fr(y)}.`,
+    ]);
+  });
+
+  const nested = many(16, () => {
+    const x = proper([2, 3, 4, 5]);
+    const y = proper([2, 3, 4, 5, 6]);
+    if (!x || !y) return null;
+    const m = x[1] * y[1] * R.ri(1, p ? 6 : 4);
+    const v = (m / y[1]) * y[0] * (x[0] / x[1]);
+    if (!Number.isInteger(v)) return null;
+    if (!qeq(q(v), qmul(qmul(q(m), y), x))) return null;
+    return P(`What is ${fr(x)} of ${fr(y)} of ${m}?`, I(v), [
+      `Work from the right: ${fr(y)} of ${m} is ${m} ÷ ${y[1]} × ${y[0]} = ${(m / y[1]) * y[0]}.`,
+      `Then ${fr(x)} of ${(m / y[1]) * y[0]} is ${(m / y[1]) * y[0]} ÷ ${x[1]} × ${x[0]} = ${v}.`,
+    ]);
+  });
+
+  const warm = mix(simple, wholeTimes, ofQty);
+  const core = mix(cancel, mixedNum, square, three, ofQty.slice(9));
+  // At PSAT level the hardest tier leans on negative factors; the middle-school level stays positive.
+  const chal = p
+    ? mix(negative, missing, nested, negative.slice(9), cancel.slice(12))
+    : mix(missing, nested, mixedNum.slice(11), three.slice(9), cancel.slice(12));
+  return { warm, core, chal };
+}
+
+const BUILD = { lcm, clear, solve, single, cross, parens, check, multiply };
 
 async function main() {
   const { readAnswer, contentValue, hasForm, approx } = await import(
@@ -970,7 +1170,7 @@ async function main() {
     for (const id of ORDER) {
       let list;
       try {
-        list = bands(BUILD[id](level), `${level}.${id}`, seen);
+        list = bands(BUILD[id](level), `${level}.${id}`, seen, SIZE[id]);
       } catch (e) {
         problems.push(e.message);
         continue;
@@ -1031,11 +1231,11 @@ async function main() {
   const dir = path.join(ROOT, 'apps/web/features/math');
   fs.writeFileSync(
     path.join(dir, 'psat-fraction-equations-problems.ts'),
-    `import type { GuideProblem } from './guide-problem';\n\n/** 25 problems per Equations with Fractions chapter, simple to complex: 1–8 warm-up, 9–17 core, 18–25 challenge. Generated from small templates, so every answer is computed. */\nexport const FRACTION_EQUATIONS_PROBLEMS: Record<string, GuideProblem[]> = ${JSON.stringify(dump('psat'), null, 1)};\n`,
+    `import type { GuideProblem } from './guide-problem';\n\n/** 25 problems per Equations with Fractions chapter, simple to complex: 1–8 warm-up, 9–17 core, 18–25 challenge; Multiplying fractions has 50 (16 warm-up, 18 core, 16 challenge). Generated from small templates, so every answer is computed. */\nexport const FRACTION_EQUATIONS_PROBLEMS: Record<string, GuideProblem[]> = ${JSON.stringify(dump('psat'), null, 1)};\n`,
   );
   fs.writeFileSync(
     path.join(dir, 'psat-fraction-equations-middle.ts'),
-    `import type { GuideProblem } from './guide-problem';\n\n/**\n * Middle-school (grades 6–8) problems per Equations with Fractions chapter, 25 each from simple to\n * complex, each tagged with a Florida B.E.S.T. benchmark (MA.6.NSO.3.1 and MA.8.AR.2.1). A teacher\n * should check the codes. Generated, so every answer is computed.\n */\nexport const FRACTION_EQUATIONS_MIDDLE: Record<string, GuideProblem[]> = ${JSON.stringify(dump('ms'), null, 1)};\n`,
+    `import type { GuideProblem } from './guide-problem';\n\n/**\n * Middle-school (grades 6–8) problems per Equations with Fractions chapter, 25 each from simple to\n * complex (50 for Multiplying fractions), each tagged with a Florida B.E.S.T. benchmark (MA.6.NSO.3.1 and MA.8.AR.2.1). A teacher\n * should check the codes. Generated, so every answer is computed.\n */\nexport const FRACTION_EQUATIONS_MIDDLE: Record<string, GuideProblem[]> = ${JSON.stringify(dump('ms'), null, 1)};\n`,
   );
   console.log('written fraction-equation problems');
 }

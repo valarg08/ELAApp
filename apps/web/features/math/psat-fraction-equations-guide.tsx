@@ -27,6 +27,10 @@ const FIGURES: Guide['figures'] = {
     file: 'parens',
     alt: 'Brackets over denominators. For x plus 1 over 2 minus x minus 1 over 3 equals 2, multiply by 6. This gives 3 times (x plus 1) minus 2 times (x minus 1) equals 12. Distribute: 3x plus 3 minus 2x plus 2 equals 12, so x equals 7.',
   },
+  multiply: {
+    file: 'multiply',
+    alt: 'Multiplying two fractions with an area model. A rectangle is cut into 3 rows and 5 columns, giving 15 small boxes. Two of the three rows are shaded for two thirds and four of the five columns for four fifths. The 8 boxes in both strips are two thirds of four fifths, so the answer is 8 over 15. Multiply 2 by 4 for the top and 3 by 5 for the bottom.',
+  },
   check: {
     file: 'check',
     alt: 'Checking a solution. For x over 4 plus 3 equals 5, the solution is x equals 8. Put 8 in both sides. The left side is 8 over 4 plus 3, which is 5, and the right side is 5. Both sides match, so 8 is correct.',
@@ -140,6 +144,24 @@ const TOPICS: Topic[] = [
       '(x − 7)/3 = x/5 + 2 gives x = 65/2. Left: (65/2 − 7)/3 = (51/2)/3 = 17/2. Right: (65/2)/5 + 2 = 13/2 + 2 = 17/2. The sides match.',
     tip: 'Check in the original equation. If you check in a cleared equation that already has a mistake, a wrong answer can still look right.',
   },
+  {
+    id: 'multiply',
+    title: 'Multiplying fractions',
+    own: true,
+    intro:
+      'Clearing fractions rests on multiplying them, so this chapter practises that one move on its own. Multiplying is the kindest thing you can do to two fractions: there is no common denominator to find.',
+    rules: [
+      'Multiply the top numbers together and the bottom numbers together: a/b × c/d is (a × c)/(b × d).',
+      'A whole number is a fraction over 1, so 6 × 3/4 is 6/1 × 3/4.',
+      'Turn a mixed number into an improper fraction before you multiply.',
+      '"Of" means multiply: 3/5 of 40 is 3/5 × 40.',
+      'Cancel a common factor between any top number and any bottom number first, and the numbers stay small.',
+      'One minus sign makes the answer negative; two make it positive.',
+    ],
+    example:
+      '4/9 × 3/8: the 3 and the 9 both divide by 3, and the 4 and the 8 both divide by 4, which leaves 1/3 × 1/2 = 1/6. Multiplying first gives 12/72, which cancels to the same 1/6.',
+    tip: 'Do not hunt for a common denominator. That is for adding and subtracting. Multiplying needs nothing but the four numbers in front of you.',
+  },
 ];
 
 const PRACTICE: Guide['practice'] = [
@@ -171,11 +193,11 @@ const REVIEW: Guide['review'] = [
   ['Check', 'put the answer in the original equation: both sides must match'],
 ];
 
-/** The PSAT equations with fractions guide: seven topics, summarised in our own words from a GoTutor Math video. */
+/** The PSAT equations with fractions guide: seven topics summarised in our own words from a GoTutor Math video, and our own eighth on multiplying fractions. */
 export const FRACTION_EQUATIONS: Guide = {
   title: 'Equations with Fractions',
   blurb:
-    'Seven topics on solving linear equations that have fractions in two steps: clear the fractions with the LCM, then solve. Rules, worked examples and practice. The video has no chapter times, so each topic links to the whole video.',
+    'Eight topics: seven on solving linear equations that have fractions in two steps — clear the fractions with the LCM, then solve — and one of our own on multiplying fractions. Rules, worked examples and practice. The video has no chapter times, so each topic links to the whole video.',
   folder: 'fraction-equations',
   href: '/psat/fraction-equations',
   video: {
@@ -199,7 +221,7 @@ export function PsatFractionEquationsGuide() {
   return <StudyGuide guide={FRACTION_EQUATIONS} />;
 }
 
-/** One Equations with Fractions chapter as a sub-module: its notes and 25 problems. */
+/** One Equations with Fractions chapter as a sub-module: its notes and 25 problems, or 50 for Multiplying fractions. */
 export function PsatFractionEquationsTopic({ topicId }: { topicId: string }) {
   return <GuideTopicPage guide={FRACTION_EQUATIONS} topicId={topicId} />;
 }
