@@ -35,8 +35,9 @@ function writeCollapsed(key: string, value: boolean) {
 /**
  * A side panel of the course frame (light teal Chapters on the left, light cyan Progress on the right), with its
  * content rendered once. With `mobileFold` (Chapters) a button shows the content on phones. With
- * `collapsible` (the writing workspace) a button folds the panel to a slim rail on wider screens,
- * remembered in this browser; CourseShell's grid narrows the column when it sees `data-folded`.
+ * `collapsible` (Chapters on every page, Progress in the writing workspace) a button folds the
+ * panel to a slim rail on wider screens, remembered in this browser; CourseShell's grid narrows
+ * the column when it sees `data-folded`.
  */
 export function SidePanel({
   name,
