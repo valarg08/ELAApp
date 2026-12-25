@@ -42,10 +42,13 @@ the list of them is `PSAT_GUIDES` in `apps/web/features/math/psat-guides.ts`.
 | Parallel Lines and Angles | `/psat/parallel-lines` | The Organic Chemistry Tutor | ["Parallel and Perpendicular Lines, Transversals, Alternate Interior Angles, Alternate Exterior Angles"](https://www.youtube.com/watch?v=e4o7X6LyX-I) |
 | Geometry EOC | `/psat/geometry-eoc` | Mr. Sedano's Class | ["2025 Florida Geometry EOC Released Test #1-15"](https://www.youtube.com/watch?v=bo65zzGL_lk) and ["Florida Geometry EOC Released Test Questions #16-30"](https://www.youtube.com/watch?v=Yb1xaZeXG1k) |
 | Geometry EOC Part 2 | `/psat/geometry-eoc-2` | Mr. Sedano's Class | ["Florida Geometry EOC Released Test Questions #16-30"](https://www.youtube.com/watch?v=Yb1xaZeXG1k) |
+| Powers: Multiplying scientific notation | `/psat/powers/scimul` | — | No video: our own chapter |
+| Powers: Dividing scientific notation | `/psat/powers/scidiv` | — | No video: our own chapter |
+| Equations with Fractions: Multiplying fractions | `/psat/fraction-equations/multiply` | — | No video: our own chapter |
 
-Chapters we added ourselves, which no video covers, are marked `own: true` in the guide and carry no
-"watch from" link. They are the two scientific-notation chapters in Powers and the Multiplying
-fractions chapter in Equations with Fractions.
+The last three rows are chapters we added to a guide ourselves. No video covers them: they are
+written, worked and checked here, they are marked `own: true` in the guide, and they carry no
+"watch from" link.
 
 The two Geometry EOC guides are built from videos that walk through Florida's **released** EOC
 questions. Our problems are our own: no released question is copied, reworded or renumbered, and no
