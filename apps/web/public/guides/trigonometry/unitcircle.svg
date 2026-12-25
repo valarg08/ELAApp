@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="The unit circle: a circle of radius 1 centred at the origin. A point on the circle at angle theta has coordinates cosine theta across and sine theta up. The CAST rule labels the quadrants: in quadrant 1 all ratios are positive, in quadrant 2 only sine, in quadrant 3 only tangent, in quadrant 4 only cosine.">
+<title>The unit circle: a circle of radius 1 centred at the origin. A point on the circle at angle theta has coordinates cosine theta across and sine theta up. The CAST rule labels the quadrants: in quadrant 1 all ratios are positive, in quadrant 2 only sine, in quadrant 3 only tangent, in quadrant 4 only cosine.</title>
+<style>
+.l{stroke:#334155;stroke-width:2;fill:none;stroke-linejoin:round}
+.d{stroke:#64748b;stroke-width:1.5;fill:none;stroke-dasharray:6 5}
+.a{stroke:#0d9488;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.h{stroke:#ea580c;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.b{stroke:#2563eb;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fa{fill:#0d9488;fill-opacity:.15}
+.fh{fill:#ea580c;fill-opacity:.14}
+.fb{fill:#2563eb;fill-opacity:.12}
+.dot{fill:#ea580c;stroke:none}
+text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:16px}
+.s{font-size:14px;fill:#64748b}
+.m{font-size:22px}
+.at{fill:#0f766e;font-weight:700}
+.ht{fill:#c2410c;font-weight:700}
+.bt{fill:#1d4ed8;font-weight:700}
+@media (prefers-color-scheme:dark){
+.l{stroke:#cbd5e1}.d{stroke:#94a3b8}text{fill:#e2e8f0}.s{fill:#94a3b8}
+.a{stroke:#2dd4bf}.h{stroke:#fb923c}.b{stroke:#60a5fa}.dot{fill:#fb923c}
+.at{fill:#2dd4bf}.ht{fill:#fb923c}.bt{fill:#60a5fa}}
+</style>
+<text class="t" x="20" y="24">The point at angle θ is (cos θ, sin θ)</text>
+<circle class="l" cx="170" cy="140" r="86" fill="none"/>
+<path class="d" d="M66 140 L274 140 M170 36 L170 244"/>
+<path class="b" d="M170 140 L213 65"/>
+<circle class="dot" cx="213" cy="65" r="5"/>
+<path class="d" d="M213 65 L213 140"/>
+<path class="d" d="M190 140 A20 20 0 0 0 181 123"/>
+<text class="s" x="192" y="128">θ</text>
+<text class="bt" x="232" y="44">(cos θ, sin θ)</text>
+<text class="at" x="222" y="112" text-anchor="middle">A</text>
+<text class="at" x="120" y="112" text-anchor="middle">S</text>
+<text class="at" x="120" y="186" text-anchor="middle">T</text>
+<text class="at" x="222" y="186" text-anchor="middle">C</text>
+<text class="s" x="170" y="244" text-anchor="middle">radius 1</text>
+<text class="t" x="330" y="70">CAST, from quadrant 4 counterclockwise</text>
+<text x="330" y="106">A — quadrant 1: all three positive</text>
+<text x="330" y="136">S — quadrant 2: only sine positive</text>
+<text x="330" y="166">T — quadrant 3: only tangent positive</text>
+<text x="330" y="196">C — quadrant 4: only cosine positive</text>
+<text class="s" x="330" y="228">The quadrant gives the sign; the reference</text>
+<text class="s" x="330" y="246">angle gives the size.</text>
+</svg>

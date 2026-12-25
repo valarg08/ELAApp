@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="A sine curve for y equals a sine of k x plus c. The midline is the line y equals c, the amplitude a is the distance from the midline up to a peak, and the period is the horizontal distance from one peak to the next, which is 360 degrees divided by k.">
+<title>A sine curve for y equals a sine of k x plus c. The midline is the line y equals c, the amplitude a is the distance from the midline up to a peak, and the period is the horizontal distance from one peak to the next, which is 360 degrees divided by k.</title>
+<style>
+.l{stroke:#334155;stroke-width:2;fill:none;stroke-linejoin:round}
+.d{stroke:#64748b;stroke-width:1.5;fill:none;stroke-dasharray:6 5}
+.a{stroke:#0d9488;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.h{stroke:#ea580c;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.b{stroke:#2563eb;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fa{fill:#0d9488;fill-opacity:.15}
+.fh{fill:#ea580c;fill-opacity:.14}
+.fb{fill:#2563eb;fill-opacity:.12}
+.dot{fill:#ea580c;stroke:none}
+text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:16px}
+.s{font-size:14px;fill:#64748b}
+.m{font-size:22px}
+.at{fill:#0f766e;font-weight:700}
+.ht{fill:#c2410c;font-weight:700}
+.bt{fill:#1d4ed8;font-weight:700}
+@media (prefers-color-scheme:dark){
+.l{stroke:#cbd5e1}.d{stroke:#94a3b8}text{fill:#e2e8f0}.s{fill:#94a3b8}
+.a{stroke:#2dd4bf}.h{stroke:#fb923c}.b{stroke:#60a5fa}.dot{fill:#fb923c}
+.at{fill:#2dd4bf}.ht{fill:#fb923c}.bt{fill:#60a5fa}}
+</style>
+<text class="t" x="20" y="24">y = a·sin(k(x − d)) + c</text>
+<path class="d" d="M40 140 L600 140"/>
+<path class="b" d="M60 140 C91 78 154 78 185 140 C216 202 279 202 310 140 C341 78 404 78 435 140 C466 202 529 202 560 140"/>
+<path class="d" d="M122 78 L122 140 M310 140 L310 206"/>
+<path class="h" d="M122 82 L122 136"/>
+<text class="ht" x="132" y="112">amplitude a</text>
+<text class="s" x="604" y="132" text-anchor="end">midline y = c</text>
+<path class="a" d="M122 60 L372 60"/>
+<path class="a" d="M122 54 L122 66 M372 54 L372 66"/>
+<text class="at" x="247" y="46" text-anchor="middle">period = 360° ÷ k</text>
+<text class="s" x="40" y="236">Maximum c + a, minimum c − a. A negative a flips the wave over.</text>
+<text class="s" x="40" y="214">sin starts on the midline going up; cos starts at a maximum.</text>
+</svg>

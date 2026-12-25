@@ -198,3 +198,18 @@ node tools/content-generators/fraction-equations/figs.cjs    # writes public/gui
 - Typed answers are whole numbers or fractions (yes/no is 1/0).
 - Middle-school problems are tagged MA.6.NSO.3.1 (LCM chapter) and MA.8.AR.2.1 (the rest); a teacher should check that each chapter fits its code.
 - The video's examples stay in the notes. Practice problems are separate (the generator has a ban list).
+
+## PSAT Trigonometry guide (`trigonometry/`)
+
+Generates the problem file and diagrams of `/psat/trigonometry`:
+
+```bash
+node tools/content-generators/trigonometry/build.cjs   # writes psat-trigonometry-problems.ts
+pnpm exec prettier --write apps/web/features/math/psat-trigonometry-problems.ts
+node tools/content-generators/trigonometry/figs.cjs    # writes public/guides/trigonometry/*.svg
+```
+
+- Ten chapters, 25 problems each at a single level (1–8 warm-up, 9–17 core, 18–25 challenge). `lib.cjs` holds the exact-value machinery, `kit.cjs` the seeded numbers and answer records, `chapters1.cjs` chapters 1–5 and `chapters2.cjs` chapters 6–10.
+- **Every answer is exact.** math-check has no rounding form, so questions are built from special angles (multiples of 30° and 45°), Pythagorean triples and cosine-law triangles with a 60°, 90° or 120° angle. Answers are whole numbers, fractions, simplified radicals (`radical`) or multiples of π (`pi`); angles are whole degrees; yes/no is 1/0; a quadrant is 1–4; "which law" is 1 sine, 2 cosine.
+- Ratios live in a small n√r/d type (`V`), and `exact()` re-checks each value against `Math.sin`, `Math.cos` or `Math.tan` before it is used — the check that caught cos 180° coming back as +1. The equation chapter finds its solutions by searching every special angle, so the answers are derived, not asserted.
+- The video's examples stay in the notes; the generator's `NOTES` ban list keeps them out of the practice sets.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="Solving sine theta equals one half between 0 and 360 degrees. The reference angle is 30 degrees, and sine is positive in quadrants 1 and 2, so the solutions are 30 degrees and 150 degrees.">
+<title>Solving sine theta equals one half between 0 and 360 degrees. The reference angle is 30 degrees, and sine is positive in quadrants 1 and 2, so the solutions are 30 degrees and 150 degrees.</title>
+<style>
+.l{stroke:#334155;stroke-width:2;fill:none;stroke-linejoin:round}
+.d{stroke:#64748b;stroke-width:1.5;fill:none;stroke-dasharray:6 5}
+.a{stroke:#0d9488;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.h{stroke:#ea580c;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.b{stroke:#2563eb;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fa{fill:#0d9488;fill-opacity:.15}
+.fh{fill:#ea580c;fill-opacity:.14}
+.fb{fill:#2563eb;fill-opacity:.12}
+.dot{fill:#ea580c;stroke:none}
+text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:16px}
+.s{font-size:14px;fill:#64748b}
+.m{font-size:22px}
+.at{fill:#0f766e;font-weight:700}
+.ht{fill:#c2410c;font-weight:700}
+.bt{fill:#1d4ed8;font-weight:700}
+@media (prefers-color-scheme:dark){
+.l{stroke:#cbd5e1}.d{stroke:#94a3b8}text{fill:#e2e8f0}.s{fill:#94a3b8}
+.a{stroke:#2dd4bf}.h{stroke:#fb923c}.b{stroke:#60a5fa}.dot{fill:#fb923c}
+.at{fill:#2dd4bf}.ht{fill:#fb923c}.bt{fill:#60a5fa}}
+</style>
+<text class="t" x="20" y="24">sin θ = 1/2 for 0° ≤ θ &lt; 360°</text>
+<circle class="l" cx="170" cy="140" r="80" fill="none"/>
+<path class="d" d="M74 140 L266 140 M170 44 L170 222"/>
+<path class="h" d="M80 100 L260 100"/>
+<path class="b" d="M170 140 L239 100 M170 140 L101 100"/>
+<circle class="dot" cx="239" cy="100" r="5"/>
+<circle class="dot" cx="101" cy="100" r="5"/>
+<text class="bt" x="248" y="92">30°</text>
+<text class="bt" x="92" y="92" text-anchor="end">150°</text>
+<text class="ht" x="170" y="86" text-anchor="middle">height 1/2</text>
+<text class="s" x="170" y="234" text-anchor="middle">sine is the height</text>
+<text class="t" x="330" y="70">Four steps</text>
+<text x="330" y="104">1. Get the ratio by itself.</text>
+<text x="330" y="132">2. Reference angle: sin⁻¹(1/2) = 30°.</text>
+<text x="330" y="160">3. CAST: sine is positive in Q1 and Q2.</text>
+<text x="330" y="188">4. θ = 30° and θ = 180° − 30° = 150°.</text>
+<text class="s" x="330" y="224">A full turn usually holds two solutions —</text>
+<text class="s" x="330" y="244">losing one is the usual lost mark.</text>
+</svg>

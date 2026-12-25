@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="Radians on a circle. One radian is the angle whose arc is as long as the radius. A half turn is pi radians, which is 180 degrees, so 30 degrees is pi over 6, 45 degrees is pi over 4, 60 degrees is pi over 3 and 90 degrees is pi over 2.">
+<title>Radians on a circle. One radian is the angle whose arc is as long as the radius. A half turn is pi radians, which is 180 degrees, so 30 degrees is pi over 6, 45 degrees is pi over 4, 60 degrees is pi over 3 and 90 degrees is pi over 2.</title>
+<style>
+.l{stroke:#334155;stroke-width:2;fill:none;stroke-linejoin:round}
+.d{stroke:#64748b;stroke-width:1.5;fill:none;stroke-dasharray:6 5}
+.a{stroke:#0d9488;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.h{stroke:#ea580c;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.b{stroke:#2563eb;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fa{fill:#0d9488;fill-opacity:.15}
+.fh{fill:#ea580c;fill-opacity:.14}
+.fb{fill:#2563eb;fill-opacity:.12}
+.dot{fill:#ea580c;stroke:none}
+text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:16px}
+.s{font-size:14px;fill:#64748b}
+.m{font-size:22px}
+.at{fill:#0f766e;font-weight:700}
+.ht{fill:#c2410c;font-weight:700}
+.bt{fill:#1d4ed8;font-weight:700}
+@media (prefers-color-scheme:dark){
+.l{stroke:#cbd5e1}.d{stroke:#94a3b8}text{fill:#e2e8f0}.s{fill:#94a3b8}
+.a{stroke:#2dd4bf}.h{stroke:#fb923c}.b{stroke:#60a5fa}.dot{fill:#fb923c}
+.at{fill:#2dd4bf}.ht{fill:#fb923c}.bt{fill:#60a5fa}}
+</style>
+<text class="t" x="20" y="24">One radian: the arc is as long as the radius</text>
+<circle class="l" cx="150" cy="140" r="80" fill="none"/>
+<path class="b" d="M150 140 L230 140"/>
+<path class="b" d="M150 140 L193 73"/>
+<path class="h" d="M230 140 A80 80 0 0 0 193 73"/>
+<text class="bt" x="186" y="158" text-anchor="middle">r</text>
+<text class="bt" x="156" y="104">r</text>
+<text class="ht" x="226" y="58">arc = r</text>
+<text class="at" x="196" y="134">1 rad</text>
+<text class="s" x="150" y="238" text-anchor="middle">about 57.3°</text>
+<text class="t" x="310" y="64">π radians = 180°</text>
+<text x="310" y="98">degrees → radians: × π/180</text>
+<text x="310" y="126">radians → degrees: × 180/π</text>
+<text class="s" x="310" y="162">30° = π/6</text><text class="s" x="404" y="162">45° = π/4</text><text class="s" x="498" y="162">60° = π/3</text>
+<text class="s" x="310" y="186">90° = π/2</text><text class="s" x="404" y="186">180° = π</text><text class="s" x="498" y="186">360° = 2π</text>
+<text class="s" x="310" y="222">Arc length s = rθ and sector area ½r²θ,</text>
+<text class="s" x="310" y="242">both with θ in radians.</text>
+</svg>

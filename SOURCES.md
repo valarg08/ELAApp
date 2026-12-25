@@ -42,6 +42,7 @@ the list of them is `PSAT_GUIDES` in `apps/web/features/math/psat-guides.ts`.
 | Parallel Lines and Angles | `/psat/parallel-lines` | The Organic Chemistry Tutor | ["Parallel and Perpendicular Lines, Transversals, Alternate Interior Angles, Alternate Exterior Angles"](https://www.youtube.com/watch?v=e4o7X6LyX-I) |
 | Geometry EOC | `/psat/geometry-eoc` | Mr. Sedano's Class | ["2025 Florida Geometry EOC Released Test #1-15"](https://www.youtube.com/watch?v=bo65zzGL_lk) and ["Florida Geometry EOC Released Test Questions #16-30"](https://www.youtube.com/watch?v=Yb1xaZeXG1k) |
 | Geometry EOC Part 2 | `/psat/geometry-eoc-2` | Mr. Sedano's Class | ["Florida Geometry EOC Released Test Questions #16-30"](https://www.youtube.com/watch?v=Yb1xaZeXG1k) |
+| Trigonometry | `/psat/trigonometry` | JensenMath | ["All of TRIGONOMETRY in 36 minutes! (top 10 must knows)"](https://www.youtube.com/watch?v=v4eUxyMip0c) |
 | Powers: Multiplying scientific notation | `/psat/powers/scimul` | — | No video: our own chapter |
 | Powers: Dividing scientific notation | `/psat/powers/scidiv` | — | No video: our own chapter |
 | Equations with Fractions: Multiplying fractions | `/psat/fraction-equations/multiply` | — | No video: our own chapter |

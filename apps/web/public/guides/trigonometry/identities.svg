@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="The Pythagorean identity on the unit circle. A point at angle theta has coordinates cosine theta and sine theta, and the radius is 1, so by Pythagoras sine squared theta plus cosine squared theta equals 1. Dividing through by cosine squared gives 1 plus tangent squared equals secant squared.">
+<title>The Pythagorean identity on the unit circle. A point at angle theta has coordinates cosine theta and sine theta, and the radius is 1, so by Pythagoras sine squared theta plus cosine squared theta equals 1. Dividing through by cosine squared gives 1 plus tangent squared equals secant squared.</title>
+<style>
+.l{stroke:#334155;stroke-width:2;fill:none;stroke-linejoin:round}
+.d{stroke:#64748b;stroke-width:1.5;fill:none;stroke-dasharray:6 5}
+.a{stroke:#0d9488;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.h{stroke:#ea580c;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.b{stroke:#2563eb;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fa{fill:#0d9488;fill-opacity:.15}
+.fh{fill:#ea580c;fill-opacity:.14}
+.fb{fill:#2563eb;fill-opacity:.12}
+.dot{fill:#ea580c;stroke:none}
+text{font:17px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#334155}
+.t{font-weight:700;font-size:16px}
+.s{font-size:14px;fill:#64748b}
+.m{font-size:22px}
+.at{fill:#0f766e;font-weight:700}
+.ht{fill:#c2410c;font-weight:700}
+.bt{fill:#1d4ed8;font-weight:700}
+@media (prefers-color-scheme:dark){
+.l{stroke:#cbd5e1}.d{stroke:#94a3b8}text{fill:#e2e8f0}.s{fill:#94a3b8}
+.a{stroke:#2dd4bf}.h{stroke:#fb923c}.b{stroke:#60a5fa}.dot{fill:#fb923c}
+.at{fill:#2dd4bf}.ht{fill:#fb923c}.bt{fill:#60a5fa}}
+</style>
+<text class="t" x="20" y="24">The identity is Pythagoras on the unit circle</text>
+<path class="d" d="M60 200 L280 200 M170 90 L170 244"/>
+<path class="l" d="M260 200 A90 90 0 0 0 170 110" fill="none"/>
+<path class="fb" d="M170 200 L234 136 L234 200 Z"/>
+<path class="b" d="M170 200 L234 136"/>
+<path class="h" d="M234 200 L234 136"/>
+<path class="a" d="M170 200 L234 200"/>
+<path class="l" d="M222 200 L222 188 L234 188"/>
+<text class="bt" x="188" y="160">1</text>
+<text class="ht" x="246" y="174">sin θ</text>
+<text class="at" x="202" y="222" text-anchor="middle">cos θ</text>
+<path class="d" d="M192 200 A22 22 0 0 0 186 185"/>
+<text class="s" x="196" y="190">θ</text>
+<text class="m" x="330" y="86">sin²θ + cos²θ = 1</text>
+<text class="s" x="330" y="112">the legs and the radius, squared</text>
+<text class="m" x="330" y="152">1 + tan²θ = sec²θ</text>
+<text class="s" x="330" y="178">divide the first one by cos²θ</text>
+<text class="s" x="330" y="214">tan θ = sin θ / cos θ</text><text class="s" x="490" y="214">cot θ = 1 / tan θ</text>
+<text class="s" x="330" y="238">csc θ = 1 / sin θ</text><text class="s" x="490" y="238">sec θ = 1 / cos θ</text>
+</svg>

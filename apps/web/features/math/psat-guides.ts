@@ -12,6 +12,7 @@ import { PARALLEL_LINES } from './psat-parallel-lines-guide';
 import { POWERS } from './psat-powers-guide';
 import { QUADRATICS } from './psat-quadratics-guide';
 import { RADICALS } from './psat-radicals-guide';
+import { TRIGONOMETRY } from './psat-trigonometry-guide';
 import type { Guide } from './study-guide';
 
 /**
@@ -34,4 +35,5 @@ export const PSAT_GUIDES: { guide: Guide; icon: string }[] = [
   { guide: FRACTION_EQUATIONS, icon: '½' },
   { guide: GEOMETRY_EOC, icon: '△' },
   { guide: GEOMETRY_EOC_2, icon: '◎' },
+  { guide: TRIGONOMETRY, icon: 'θ' },
 ];
