@@ -102,12 +102,51 @@ rubrics and problems are written here. What follows is what they do lean on.
   (1965). Our lessons prove each one with algebra rather than presenting it as magic, which is the
   track's rule: never call a pattern "magic", always say why it works.
 
-### Math (AMC 10), PSAT and SAT
+## 4. The exam-preparation tracks
 
-Original problems throughout, shaped by the exam frameworks in §2. The PSAT study guides are the one
-place a video sits behind the notes, and those are listed in §1.
+Every question in these three tracks is written here. What comes from outside is the shape of the
+test: how long it is, what it asks and in what proportions. The bodies behind those tests are in
+§2, and the PSAT study-guide videos in §1.
 
-## 4. Design
+### PSAT Math
+
+- **The test's published shape** (psat-design.md): two modules, 44 questions, 70 minutes,
+  four-choice and typed answers, a calculator on every question, no penalty for a wrong answer. The
+  four units are the test's own content areas — Algebra; Advanced Math; Problem-Solving and Data
+  Analysis; Geometry and Trigonometry.
+- **The questions are ours.** No College Board PSAT or SAT question is copied or reworded, and the
+  track carries no College Board logo or claim of endorsement.
+- **The review sheet** (`content/math/psat-facts.json`, shown at `/psat/review`) is our own summary
+  of the facts the test expects, not a reproduction of anyone's formula sheet.
+- **The study guides** are the one place an outside source sits behind the notes: the videos in §1.
+
+### SAT Math
+
+- **Format and rules follow the College Board's digital SAT** (sat-design.md §1): two modules of 22
+  questions, 35 minutes each, module 2 adaptive on the module 1 result, about 75% four-choice and
+  25% typed, a calculator and an on-screen reference sheet throughout, no penalty for a wrong
+  answer, and the typed-answer rules (whole number, decimal or fraction, at most 5 characters). Ours
+  leaves out the real test's unscored trial questions.
+- **The content areas are the SAT's; the weights are not.** Ours are 42.5% Algebra, 20% Advanced
+  Math, 25% Problem-Solving and Data Analysis, 12.5% Geometry, against the College Board's roughly
+  35 / 35 / 15 / 15, and we leave trigonometry out — the track is for grades 8–10, and the weights
+  were set deliberately (sat-design.md §2).
+- **The questions are ours**, written for each week in `content/sat/week-XX` with the scripts in
+  `tools/content-generators/sat`: 66 a week (module 1, plus both versions of the adaptive module 2),
+  of which a student answers 44.
+- **The 200–800 estimate is ours.** The College Board does not publish its conversion, and the
+  result page says so rather than passing the number off as an official score.
+
+### Math (AMC 10)
+
+- **The AMC 10's format and topic spread**, from the Mathematical Association of America: 25
+  problems in 75 minutes, five choices (A–E), no calculator (math-design.md).
+- **Original AMC-style problems only** — never a past AMC problem copied, reworded or renumbered,
+  and no MAA logo or claim of endorsement. A student who works an official paper on their own can
+  log it at `/math/past-papers`, which stores answer letters and topic tags and never the problem
+  text.
+
+## 5. Design
 
 | Thing | Source |
 | --- | --- |
@@ -116,7 +155,7 @@ place a video sits behind the notes, and those are listed in §1.
 | Typeface | The reader's own system UI font (`system-ui`); no font is bundled or fetched. |
 | Maths typesetting | [KaTeX](https://katex.org/) (MIT). |
 
-## 5. Software
+## 6. Software
 
 The app is built on open-source software. The full, exact list is in the `package.json` files and
 `pnpm-lock.yaml`; the main pieces are:
